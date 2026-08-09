@@ -2,7 +2,7 @@
 Player Name: axL
 List Name: Champion of Faith
 Factions Used: Adepta Sororitas
-Army Points: 995
+Army Points: 975
 Army Enhancements (list on which model): None
 Disposition: Disruption
 Detachment(s): Champions of Faith
@@ -60,10 +60,9 @@ Battle Sisters Squad (100 pts)
     • Close combat weapon
     • Multi-melta
   • Sister Superior
+    • Boltgun
     • Bolt pistol
     • Close combat weapon
-    • Plasma pistol
-    • Power weapon
 
 
 DEDICATED TRANSPORTS:
@@ -75,16 +74,15 @@ Immolator (100 pts)
 
 
 OTHER DATASHEETS:
-Retributor Squad (125 pts)
+Retributor Squad (105 pts)
   • 4x Retributor
     • 4x Bolt pistol
     • 4x Close combat weapon
     • 4x Multi-melta
   • Retributor Superior
+    • Boltgun
     • Bolt pistol
     • Close combat weapon
-    • Plasma pistol
-    • Power weapon
 
 Seraphim Squad (75 pts)
   • 2x Seraphim

@@ -20,7 +20,7 @@ When answering any rules question, consult sources in this order and stop at the
 When building or validating an army list, consult sources in this order:
 
 1. Official faction pack for the relevant army, in [faction_pack/](faction_pack/)
-2. Corresponding datasheet/dataslate JSON for the army in [wh40k-11e/](wh40k-11e/) — **run `git pull` in this folder first to ensure the data is up to date**. Examples:
+2. Corresponding datasheet/dataslate JSON for the army in [wh40k-11e/](wh40k-11e/) — **this is a git submodule; update it first** (see "Always update the datasheet submodule before list building" below). Examples:
    - Adepta Sororitas: [wh40k-11e/Imperium - Adepta Sororitas.json](wh40k-11e/Imperium%20-%20Adepta%20Sororitas.json)
    - Orks: [wh40k-11e/Orks.json](wh40k-11e/Orks.json)
    - Necrons: [wh40k-11e/Necrons.json](wh40k-11e/Necrons.json)
@@ -30,9 +30,22 @@ When building or validating an army list, consult sources in this order:
    - Orks: https://wahapedia.ru/wh40k11ed/factions/orks/
    - Necrons: https://wahapedia.ru/wh40k11ed/factions/necrons/
 
+## Always update the datasheet submodule before list building
+
+[wh40k-11e/](wh40k-11e/) is a **git submodule** (see `.gitmodules`), not a plain folder — it doesn't
+update on its own. Before building or validating ANY army list, always run:
+
+```
+git submodule update --remote wh40k-11e
+```
+
+(or `git -C wh40k-11e pull` from the repo root) to pull the latest datasheets before reading points,
+wargear, or Leader/attachment data from it. Skipping this risks building a list against stale points or
+outdated datasheets. Do this every time list-building starts, not just the first time.
+
 ## Verifying points and Leader/attachment eligibility
 
-`listes/available_units.txt` intentionally does **not** store point costs — they drift between balance
+`lists/available_units.txt` intentionally does **not** store point costs — they drift between balance
 dataslates and go stale. Before building or validating any list, re-derive both of the following fresh:
 
 **Points costs** — pull from the [wh40k-11e/](wh40k-11e/) JSON for the faction (run `git pull` first).
@@ -64,7 +77,16 @@ check the datasheet text for the "even if another leader is already attached" no
 
 ## Adepta Sororitas collection constraint
 
-When creating an Adepta Sororitas list, only use units/models/wargear the user actually owns, as listed in [listes/available_units.txt](listes/available_units.txt). Treat the quantities and loadouts in that file as the hard cap on what can be included in a list — do not include units or wargear options absent from it.
+When creating an Adepta Sororitas list, only use units/models/wargear the user actually owns, as listed in [lists/available_units.txt](lists/available_units.txt). Treat the quantities and loadouts in that file as the hard cap on what can be included in a list — do not include units or wargear options absent from it.
+
+## List files
+
+Built army lists live under [lists/](lists/), organized into points-level subfolders (e.g.
+`lists/1000pts/`, `lists/2000pts/`). Filenames don't repeat the points total since the folder already
+says it (e.g. `lists/2000pts/hallowed_martyrs.txt`, not `hallowed_martyrs_2000.txt`). When creating a
+new list, place it in the subfolder matching its points total, creating that subfolder if it doesn't
+exist yet, and name the file after its detachment (add a short suffix if you need to disambiguate
+multiple lists on the same detachment/points level, e.g. `champion_of_faith__melta.txt`).
 
 ## Tournament list examples
 

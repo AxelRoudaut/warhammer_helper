@@ -1,4 +1,4 @@
-Champion of Faith - Adepta Sororitas - Disruption - Champions of Faith (1000 Points)
+Champion of Faith - Adepta Sororitas - Disruption - Champions of Faith (980 Points)
 
 
 Attached Units:
@@ -37,8 +37,7 @@ Hospitaller + Celestian Sacresants (225 pts)
 Battleline:
 Battle Sisters Squad (100 pts)
   • Sister Superior
-    • Plasma pistol
-    • Power weapon
+    • Boltgun
     • Bolt pistol
     • Close combat weapon
   • Battle Sister w/ Special Weapon
@@ -61,12 +60,11 @@ Battle Sisters Squad (100 pts)
 
 
 Infantry:
-Retributor Squad (125 pts)
+Retributor Squad (105 pts)
   • Retributor Superior
-    • Plasma pistol
-    • Power weapon
-    • Close combat weapon
+    • Boltgun
     • Bolt pistol
+    • Close combat weapon
   • 4x Retributor
     • 4x Multi-melta
     • 4x Close combat weapon

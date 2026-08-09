@@ -1,4 +1,4 @@
-Penitent - Adepta Sororitas - Take and Hold - Penitent Host (1000 Points)
+Penitent - Adepta Sororitas - Take and Hold - Penitent Host (990 Points)
 
 
 Attached Units:
@@ -15,10 +15,9 @@ Ministorum Priest + Arco-Flagellants (205 pts)
 Infantry:
 Dominion Squad (90 pts)
   • Dominion Superior
-    • Power weapon
+    • Boltgun
     • Bolt pistol
     • Close combat weapon
-    • Ministorum hand flamer
   • Dominion w/ Simulacrum Imperialis
     • Bolt pistol
     • Boltgun
@@ -47,12 +46,11 @@ Repentia Squad (140 pts)
   • 9x Sister Repentia
     • 9x Penitent Eviscerator
 
-Retributor Squad (115 pts)
+Retributor Squad (105 pts)
   • Retributor Superior
-    • Plasma pistol
-    • Power weapon
-    • Close combat weapon
+    • Boltgun
     • Bolt pistol
+    • Close combat weapon
   • 4x Retributor
     • 2x Multi-melta
     • 2x Heavy bolter
@@ -76,13 +74,8 @@ Mortifiers (70 pts)
     • Anchorite Sarcophagus
     • Twin Penitent Flails
 
-Penitent Engines (70 pts)
-  • Penitent Engine
-    • Penitent Flamers
-    • Twin Penitent Buzz-Blades
-
-Penitent Engines (70 pts)
-  • Penitent Engine
-    • Penitent Flamers
-    • Twin Penitent Buzz-Blades
+Penitent Engines (140 pts)
+  • 2x Penitent Engine
+    • 2x Penitent Flamers
+    • 2x Twin Penitent Buzz-Blades
 

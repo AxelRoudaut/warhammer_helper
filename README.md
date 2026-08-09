@@ -16,11 +16,11 @@ and workflow instructions that govern how rules questions get answered and how l
   Death World Jungle/Snow and Imperial/Maelstrom World terrain sets.
 - **[wh40k-11e/](wh40k-11e/)** — Git submodule/clone of community-maintained datasheet JSON per
   faction (BattleScribe catalogue format). Pull before use to get current points and wargear data.
-- **[listes/](listes/)** — Built army lists and the collection reference:
+- **[lists/](lists/)** — Built army lists and the collection reference:
   - `available_units.txt` — the hard cap on what an Adepta Sororitas list may include: every unit,
     quantity, and loadout actually owned. No points are stored here (see CLAUDE.md for why).
-  - the rest are individual army lists, one file per list, named after their detachment and points
-    total (e.g. `hallowed_martyrs_2000.txt`).
+  - points-level subfolders (`1000pts/`, `2000pts/`, ...) each holding one file per list, named after
+    its detachment (e.g. `2000pts/hallowed_martyrs.txt`).
 
 ## Working with this repo
 

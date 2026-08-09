@@ -1,0 +1,97 @@
+Battle Hymns - Adepta Sororitas - Take and Hold - Sanctified Orators (1000 Points)
+
+
+Attached Units:
+Canoness + Celestian Sacresants (235 pts)
+  Canoness (60 pts)
+    • Blessed blade
+    • Condemnor boltgun
+    • E: Hagiomnifex (25 pts)
+  Celestian Sacresants (150 pts)
+    • Sacresant Superior
+      • Anointed Halberd
+      • Bolt pistol
+    • 9x Celestian Sacresant (Anointed Halberd)
+      • 9x Anointed Halberd
+      • 9x Bolt pistol
+
+Ministorum Priest + Arco-Flagellants (215 pts)
+  Ministorum Priest (50 pts)
+    • Zealot's vindictor
+    • E: Hagiomnifex (25 pts)
+  Arco-Flagellants (140 pts)
+    • 10x Arco-Flagellant
+      • 10x Arco-flails
+
+Palatine + Battle Sisters Squad (150 pts)
+  Palatine (50 pts)
+    • Palatine blade
+    • Plasma pistol
+  Battle Sisters Squad (100 pts)
+    • Sister Superior
+      • Boltgun
+      • Bolt pistol
+      • Close combat weapon
+    • Battle Sister w/ Special Weapon
+      • Meltagun
+      • Bolt pistol
+      • Close combat weapon
+    • Battle Sister w/ Special or Heavy Weapon
+      • Multi-melta
+      • Bolt pistol
+      • Close combat weapon
+    • Battle Sister w/ Simulacrum Imperialis
+      • Bolt pistol
+      • Boltgun
+      • Simulacrum Imperialis
+      • Close combat weapon
+    • 6x Battle Sister
+      • 6x Bolt pistol
+      • 6x Boltgun
+      • 6x Close combat weapon
+
+Hospitaller + Retributor Squad (170 pts)
+  Hospitaller (65 pts)
+    • Chirugeon's tools
+    • Bolt pistol
+  Retributor Squad (105 pts)
+    • Retributor Superior
+      • Boltgun
+      • Bolt pistol
+      • Close combat weapon
+    • 2x Retributor
+      • 2x Multi-melta
+      • 2x Close combat weapon
+      • 2x Bolt pistol
+    • 2x Retributor
+      • 2x Heavy bolter
+      • 2x Close combat weapon
+      • 2x Bolt pistol
+
+
+Character:
+Dialogus (40 pts)
+  • Dialogus Staff
+  • Bolt pistol
+
+Palatine (50 pts)
+  • Palatine blade
+  • Plasma pistol
+
+
+Infantry:
+Zephyrim Squad (75 pts)
+  • Zephyrim Superior
+    • Power Weapon
+    • Sacred Banner
+    • Plasma pistol
+  • 4x Zephyrim
+    • 4x Power Weapon
+    • 4x Bolt pistol
+
+
+Dedicated Transport:
+Sororitas Rhino (65 pts)
+  • Armoured tracks
+  • Storm bolter
+  • Hunter-Killer Missile
