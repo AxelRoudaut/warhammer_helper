@@ -1,0 +1,37 @@
+Adepta Sororitas - available units
+
+Morvenn Vahl
+Saint Celestine
+
+
+3x Canoness
+Dialogus
+2x Dogmata
+Hospitaller
+2x Imagifier
+3x Ministorum Priest
+2x Palatine
+
+2x Battle Sisters Squad
+
+Arco-Flagellants: 10x Arco-Flagellant
+Celestian Sacresants: Sacresant Superior, 9x Celestian Sacresant (Anointed Halberd)
+Dominion Squad: Dominion Superior, Dominion w/ Simulacrum Imperialis, 4x Dominion, 4x Dominion w/ Special Weapon
+2x Repentia Squad: Repentia Superior, 9x Sister Repentia
+Retributor Squad: Retributor Superior, 4x Retributor
+2x Seraphim Squad: Seraphim Superior, 2x Seraphim, 2x Seraphim with Special Weapons
+Zephyrim Squad: Zephyrim Superior, 4x Zephyrim - proxified with a Seraphim Squad
+
+Immolator - proxified with a Rhino
+2x Sororitas Rhino
+
+Castigator
+Exorcist - proxified with a Rhino
+Mortifiers: 2x Mortifier
+2x Paragon Warsuits: Paragon Superior, 2x Paragon Warsuit
+Penitent Engines: 2x Penitent Engine
+
+
+Note: points costs are intentionally not tracked in this file — they drift between balance
+dataslates. Always re-derive current points and Leader/attachment eligibility from the sources
+listed in CLAUDE.md before building a list.

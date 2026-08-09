@@ -1,0 +1,180 @@
+Fervent Purgation - Adepta Sororitas - Take and Hold - Bringers of Flame (2000 Points)
+
+
+Attached Units:
+Morvenn Vahl + Paragon Warsuits (380 pts)
+  Morvenn Vahl (200 pts)
+    • Paragon missile launcher
+    • Fidelis
+    • Lance of Illumination
+    • Warlord
+  Paragon Warsuits (180 pts)
+    • Paragon Superior
+      • Bolt pistol
+      • Paragon Storm Bolters
+      • Paragon War Blade
+      • Heavy Bolter
+    • 2x Paragon Warsuit
+      • 2x Bolt pistol
+      • 2x Paragon Storm Bolters
+      • 2x Paragon War Blade
+      • 2x Heavy Bolter
+
+Canoness + Dogmata + Battle Sisters Squad (205 pts)
+  Canoness (60 pts)
+    • Blessed blade
+    • Condemnor boltgun
+  Dogmata (45 pts)
+    • Mace of the Righteous
+    • Bolt pistol
+  Battle Sisters Squad (100 pts)
+    • Sister Superior
+      • Boltgun
+      • Bolt pistol
+      • Close combat weapon
+    • Battle Sister w/ Special Weapon
+      • Meltagun
+      • Bolt pistol
+      • Close combat weapon
+    • Battle Sister w/ Special or Heavy Weapon
+      • Multi-melta
+      • Bolt pistol
+      • Close combat weapon
+    • Battle Sister w/ Simulacrum Imperialis
+      • Bolt pistol
+      • Boltgun
+      • Simulacrum Imperialis
+      • Close combat weapon
+    • 6x Battle Sister
+      • 6x Bolt pistol
+      • 6x Boltgun
+      • 6x Close combat weapon
+
+Palatine + Hospitaller + Battle Sisters Squad (215 pts)
+  Palatine (50 pts)
+    • Palatine blade
+    • Plasma pistol
+  Hospitaller (65 pts)
+    • Chirugeon's tools
+    • Bolt pistol
+  Battle Sisters Squad (100 pts)
+    • Sister Superior
+      • Boltgun
+      • Bolt pistol
+      • Close combat weapon
+    • Battle Sister w/ Special Weapon
+      • Ministorum flamer
+      • Bolt pistol
+      • Close combat weapon
+    • Battle Sister w/ Special or Heavy Weapon
+      • Heavy bolter
+      • Bolt pistol
+      • Close combat weapon
+    • Battle Sister w/ Simulacrum Imperialis
+      • Bolt pistol
+      • Boltgun
+      • Simulacrum Imperialis
+      • Close combat weapon
+    • 6x Battle Sister
+      • 6x Bolt pistol
+      • 6x Boltgun
+      • 6x Close combat weapon
+
+Canoness + Dominion Squad (150 pts)
+  Canoness (60 pts)
+    • Plasma pistol
+    • Rod of Office
+    • Power weapon
+  Dominion Squad (90 pts)
+    • Dominion Superior
+      • Power weapon
+      • Bolt pistol
+      • Close combat weapon
+      • Ministorum hand flamer
+    • Dominion w/ Simulacrum Imperialis
+      • Bolt pistol
+      • Boltgun
+      • Simulacrum Imperialis
+      • Close combat weapon
+    • 4x Dominion
+      • 4x Bolt pistol
+      • 4x Boltgun
+      • 4x Close combat weapon
+    • 4x Dominion w/ Special Weapon
+      • 4x Meltagun
+      • 4x Bolt pistol
+      • 4x Close combat weapon
+
+Imagifier + Retributor Squad (160 pts)
+  Imagifier (55 pts)
+    • Close combat weapon
+    • Bolt pistol
+    • Boltgun
+  Retributor Squad (105 pts)
+    • Retributor Superior
+      • Boltgun
+      • Bolt pistol
+      • Close combat weapon
+    • 2x Retributor
+      • 2x Multi-melta
+      • 2x Close combat weapon
+      • 2x Bolt pistol
+    • 2x Retributor
+      • 2x Heavy bolter
+      • 2x Close combat weapon
+      • 2x Bolt pistol
+
+
+Character:
+Ministorum Priest (50 pts)
+  • Zealot's vindictor
+
+
+Infantry:
+Celestian Sacresants (150 pts)
+  • Sacresant Superior
+    • Anointed Halberd
+    • Bolt pistol
+  • 9x Celestian Sacresant (Anointed Halberd)
+    • 9x Anointed Halberd
+    • 9x Bolt pistol
+
+
+Vehicle:
+Paragon Warsuits (180 pts)
+  • Paragon Superior
+    • Bolt pistol
+    • Paragon Storm Bolters
+    • Paragon War Blade
+    • Heavy Bolter
+  • 2x Paragon Warsuit
+    • 2x Bolt pistol
+    • 2x Paragon Storm Bolters
+    • 2x Paragon War Blade
+    • 2x Heavy Bolter
+
+Castigator (165 pts)
+  • Armoured tracks
+  • Castigator battle cannon
+  • Hunter-Killer Missile
+  • Storm bolter
+  • 3x Heavy bolter
+
+Exorcist (180 pts)
+  • Heavy Bolter
+  • Armoured tracks
+  • Exorcist Conflagration Rockets
+  • Hunter-Killer Missile
+
+
+Dedicated Transport:
+Immolator (100 pts)
+  • Heavy Bolter
+  • Armoured tracks
+  • Immolation Flamers
+  • Hunter-Killer Missile
+
+Sororitas Rhino (65 pts)
+  • Armoured tracks
+  • Storm bolter
+  • Hunter-Killer Missile

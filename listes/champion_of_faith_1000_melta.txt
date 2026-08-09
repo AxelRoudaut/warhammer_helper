@@ -1,0 +1,95 @@
+Champion of Faith - Adepta Sororitas - Disruption - Champions of Faith (1000 Points)
+
+
+Attached Units:
+Morvenn Vahl + Paragon Warsuits (410 pts)
+  Morvenn Vahl (200 pts)
+    • Paragon missile launcher
+    • Fidelis
+    • Lance of Illumination
+    • Warlord
+  Paragon Warsuits (210 pts)
+    • Paragon Superior
+      • Bolt pistol
+      • Paragon Grenade Launchers
+      • Paragon War Blade
+      • Multi-melta
+    • 2x Paragon Warsuit
+      • 2x Paragon War Blade
+      • 2x Multi-melta
+      • 2x Paragon Grenade Launchers
+      • 2x Bolt pistol
+
+Hospitaller + Celestian Sacresants (225 pts)
+  Hospitaller (75 pts)
+    • Chirugeon's tools
+    • Bolt pistol
+    • E: Eyes of the Oracle
+  Celestian Sacresants (150 pts)
+    • Sacresant Superior
+      • Inferno pistol
+      • Anointed Halberd
+    • 9x Celestian Sacresant (Anointed Halberd)
+      • 9x Anointed Halberd
+      • 9x Bolt pistol
+
+
+Battleline:
+Battle Sisters Squad (100 pts)
+  • Sister Superior
+    • Plasma pistol
+    • Power weapon
+    • Bolt pistol
+    • Close combat weapon
+  • Battle Sister w/ Special Weapon
+    • Ministorum flamer
+    • Bolt pistol
+    • Close combat weapon
+  • Battle Sister w/ Special or Heavy Weapon
+    • Meltagun
+    • Bolt pistol
+    • Close combat weapon
+  • Battle Sister w/ Simulacrum Imperialis
+    • Bolt pistol
+    • Boltgun
+    • Simulacrum Imperialis
+    • Close combat weapon
+  • 6x Battle Sister
+    • 6x Bolt pistol
+    • 6x Boltgun
+    • 6x Close combat weapon
+
+
+Infantry:
+Retributor Squad (125 pts)
+  • Retributor Superior
+    • Plasma pistol
+    • Power weapon
+    • Close combat weapon
+    • Bolt pistol
+  • 4x Retributor
+    • 4x Multi-melta
+    • 4x Close combat weapon
+    • 4x Bolt pistol
+
+Seraphim Squad (75 pts)
+  • Seraphim Superior
+    • 2 Bolt Pistols
+      • 2x Bolt pistol
+    • Close combat weapon
+  • 2x Seraphim
+    • 2x 2 Bolt Pistols
+      • 4x Bolt pistol
+    • 2x Close combat weapon
+  • 2x Seraphim with Special Weapons
+    • 2x 2x Ministorum Hand Flamers
+      • 4x Ministorum hand flamer
+    • 2x Close combat weapon
+
+
+Dedicated Transport:
+Sororitas Rhino (65 pts)
+  • Armoured tracks
+  • Storm bolter
+  • Hunter-Killer Missile
+
