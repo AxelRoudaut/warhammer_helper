@@ -1,0 +1,146 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Player Name: axL
+List Name: Vahl's Penitents
+Factions Used: Adepta Sororitas
+Army Points: 2000
+Army Enhancements (list on which model): Refrain of Enduring Faith (on Ministorum Priest), Verse of Holy Piety (on Ministorum Priest), Catechism of Divine Penitence (on Palatine), Hagiomnifex (Upgrade) (on Imagifier)
+Disposition: Purge the Foe
+Detachment(s): Penitent Host, Sanctified Orators
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ATTACHED UNITS:
+Morvenn Vahl + Paragon Warsuits (445 pts)
+  Morvenn Vahl (245 pts)
+    • Fidelis
+    • Lance of Illumination
+    • Paragon missile launcher
+    • Warlord
+  Paragon Warsuits (200 pts)
+    • Paragon Superior
+      • Bolt pistol
+      • Multi-melta
+      • Paragon storm bolters
+      • Paragon war blade
+    • 2x Paragon Warsuit
+      • 2x Bolt pistol
+      • 2x Multi-melta
+      • 2x Paragon storm bolters
+      • 2x Paragon war blade
+
+Ministorum Priest + Arco-flagellants (205 pts)
+  Ministorum Priest (65 pts)
+    • Zealot's vindictor
+    • Enhancement: Refrain of Enduring Faith
+  Arco-flagellants (140 pts)
+    • 10x Arco-flagellant
+      • 10x Arco-flails
+
+Ministorum Priest + Arco-flagellants (205 pts)
+  Ministorum Priest (65 pts)
+    • Zealot's vindictor
+    • Enhancement: Verse of Holy Piety
+  Arco-flagellants (140 pts)
+    • 10x Arco-flagellant
+      • 10x Arco-flails
+
+Palatine + Repentia Squad (215 pts)
+  Palatine (65 pts)
+    • Palatine blade
+    • Plasma pistol
+    • Enhancement: Catechism of Divine Penitence
+  Repentia Squad (150 pts)
+    • Repentia Superior
+      • Bolt pistol
+      • Neural whips
+    • 9x Sister Repentia
+      • 9x Penitent eviscerator
+
+Imagifier + Battle Sisters Squad (170 pts)
+  Imagifier (70 pts)
+    • Bolt pistol
+    • Boltgun
+    • Close combat weapon
+    • Enhancement: Hagiomnifex (Upgrade)
+  Battle Sisters Squad (100 pts)
+    • 6x Battle Sister
+      • 6x Bolt pistol
+      • 6x Boltgun
+      • 6x Close combat weapon
+    • Battle Sister w/ Simulacrum Imperialis
+      • Bolt pistol
+      • Boltgun
+      • Close combat weapon
+      • Simulacrum Imperialis
+    • Battle Sister w/ Special Weapon
+      • Bolt pistol
+      • Close combat weapon
+      • Meltagun
+    • Battle Sister w/ Special or Heavy Weapon
+      • Bolt pistol
+      • Close combat weapon
+      • Multi-melta
+    • Sister Superior
+      • Bolt pistol
+      • Close combat weapon
+      • Plasma pistol
+      • Power weapon
+
+
+CHARACTERS:
+Intranzia Fraye (155 pts)
+  • 2x Heavy bolter
+  • Mace of Saint Praxedes
+  • Melta missile array
+  • 2x Ministorum heavy flamer
+  • Throne of Blame
+
+
+DEDICATED TRANSPORTS:
+Sororitas Rhino (75 pts)
+  • Armoured tracks
+  • Hunter-killer missile
+  • Storm bolter
+
+
+OTHER DATASHEETS:
+Repentia Squad (150 pts)
+  • Repentia Superior
+    • Bolt pistol
+    • Neural whips
+  • 9x Sister Repentia
+    • 9x Penitent eviscerator
+
+Penitent Engines (140 pts)
+  • 2x Penitent Engine
+    • 2x Penitent flamers
+    • 2x Twin penitent buzz-blades
+
+Mortifiers (140 pts)
+  • 2x Mortifier
+    • 4x Heavy bolter
+    • 2x Twin penitent buzz-blades
+    • 1x Anchorite sarcophagus
+
+Dominion Squad (100 pts)
+  • 4x Dominion
+    • 4x Bolt pistol
+    • 4x Boltgun
+    • 4x Close combat weapon
+  • Dominion w/ Simulacrum Imperialis
+    • Bolt pistol
+    • Boltgun
+    • Close combat weapon
+    • Simulacrum Imperialis
+  • 4x Dominion w/ Special Weapon
+    • 4x Bolt pistol
+    • 4x Close combat weapon
+    • 4x Ministorum flamer
+  • Dominion Superior
+    • Bolt pistol
+    • Close combat weapon
+    • Plasma pistol
+    • Power weapon
+
+
+NOTES:
+  • Embarked at start: Sororitas Rhino: Palatine + Repentia Squad (11 models)

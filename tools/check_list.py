@@ -269,6 +269,11 @@ def check(path: Path) -> list[str]:
         req = [r for r in e.get("restricted_to", []) if r not in ("Adepta Sororitas", "Character")]
         if req and not any(r in kw or r.lower() == u.name.lower() for r in req):
             err.append(f"{u.enh} requires {req}; {u.name} has {kw}")
+        # "excluding X units": check the whole (attached) unit, not just the bearer
+        unit_kw = {k for m in (u.group["members"] if u.group else [u]) for k in ds(m.name)["keywords"]}
+        bad = [x for x in e.get("excludes", []) if x in unit_kw]
+        if bad:
+            err.append(f"{u.enh} cannot go in a {bad} unit ({u.name})")
         if u.enh not in hdr_enh:
             err.append(f"{u.enh} missing from header enhancement list")
     for g in groups:
