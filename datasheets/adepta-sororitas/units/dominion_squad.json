@@ -1,0 +1,412 @@
+{
+  "name": "Dominion Squad",
+  "file": "dominion_squad.json",
+  "keywords": [
+    "Infantry",
+    "Grenades",
+    "Imperium",
+    "Dominion Squad"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "32mm",
+  "profiles": [
+    {
+      "name": "Dominion",
+      "M": "6\"",
+      "T": "3",
+      "SV": "3+",
+      "W": "1",
+      "LD": "7+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "6+",
+  "ranged_weapons": [
+    {
+      "name": "Bolt pistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Plasma pistol",
+      "profiles": [
+        {
+          "profile": "Standard",
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "7",
+          "AP": "-2",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "profile": "Supercharge",
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "8",
+          "AP": "-3",
+          "D": "2",
+          "keywords": [
+            "Pistol",
+            "Hazardous"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meltagun",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "9",
+          "AP": "-4",
+          "D": "D6",
+          "keywords": [
+            "Melta 2",
+            "Assault"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ministorum flamer",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "5",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Ignores Cover",
+            "Assault"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inferno pistol",
+      "profiles": [
+        {
+          "range": "6\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "8",
+          "AP": "-4",
+          "D": "D3",
+          "keywords": [
+            "Pistol",
+            "Melta 2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Boltgun",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Rapid Fire 1",
+            "Assault"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Combi-weapon",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "1",
+          "BS": "4+",
+          "S": "5",
+          "AP": "-1",
+          "D": "1",
+          "keywords": [
+            "Rapid Fire 1",
+            "Devastating Wounds",
+            "Anti-infantry 4+"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Condemnor boltgun",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Rapid Fire 1",
+            "Precision",
+            "Devastating Wounds",
+            "Anti-psyker 2+"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ministorum hand flamer",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Pistol",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Artificer-crafted storm bolter",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "2",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "2",
+          "keywords": [
+            "Assault",
+            "Rapid Fire 2"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Power weapon",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "2",
+          "WS": "4+",
+          "S": "4",
+          "AP": "-2",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "Chainsword",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "4+",
+          "S": "3",
+          "AP": "0",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "Close combat weapon",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "1",
+          "WS": "4+",
+          "S": "3",
+          "AP": "0",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Scouts 6\""
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Cherub",
+        "text": "Once per battle, after this unit has performed an Act of Faith, you gain 1 Miracle dice.\n\n***Designer’s Note:** Place a Cherub token next to the unit, removing it once this ability has been used.*"
+      },
+      {
+        "name": "Righteous Awareness",
+        "text": "In your opponent's Movement phase, if an enemy unit ends a move within 8” of this unit, if this unit is not within Engagement Range of one or more enemy units it can make a Normal move of up to D6”."
+      }
+    ],
+    "wargear": [
+      {
+        "name": "Simulacrum Imperialis",
+        "text": "At the end of your Command phase, for each objective marker you control that has one or more units from your army with this ability within range of it, roll one D6: on a 4+, you gain 1 Miracle dice showing a value equal to that result."
+      }
+    ],
+    "special": [
+      {
+        "name": "Holy Vanguard",
+        "text": "If this unit has a Leader unit attached to it during the Declare Battle Formations step and this unit starts the battle embarked within a **TRANSPORT**, that Leader unit gains the Scouts 6\" ability."
+      }
+    ]
+  },
+  "composition": [
+    "1 Dominion Superior",
+    "9 Dominions"
+  ],
+  "loadout": "Every model is equipped with: bolt pistol; boltgun; close combat weapon.",
+  "wargear_options": [
+    {
+      "instruction": "The Dominion Superior’s boltgun can be replaced with one of the following:",
+      "options": [
+        {
+          "name": "Bolt pistol",
+          "pts": 0
+        },
+        {
+          "name": "Combi-weapon",
+          "pts": 0
+        },
+        {
+          "name": "Condemnor boltgun",
+          "pts": 0
+        },
+        {
+          "name": "Inferno pistol",
+          "pts": 0
+        },
+        {
+          "name": "Ministorum hand flamer",
+          "pts": 0
+        },
+        {
+          "name": "Plasma pistol",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "The Dominion Superior can be equipped with one of the following:",
+      "options": [
+        {
+          "name": "Chainsword",
+          "pts": 0
+        },
+        {
+          "name": "Power weapon",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "Up to 4 Dominions can each have their boltgun replaced with one of the following:",
+      "options": [
+        {
+          "name": "Artificer-crafted storm bolter",
+          "pts": 0
+        },
+        {
+          "name": "Meltagun",
+          "pts": 5
+        },
+        {
+          "name": "Ministorum flamer",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "1 Dominion equipped with 1 boltgun can be equipped with 1 simulacrum imperialis (that model’s boltgun cannot be replaced).",
+      "options": [
+        {
+          "name": "Simulacrum Imperialis",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "1 Dominion equipped with 1 boltgun can be equipped with 1 simulacrum imperialis (that model’s boltgun cannot be replaced).",
+    "Up to 4 Dominions can each have their boltgun replaced with one of the following: ◦ 1 artificer-crafted storm bolter ◦ 1 meltagun ◦ 1 Ministorum flamer",
+    "The Dominion Superior can be equipped with one of the following: ◦ 1 chainsword ◦ 1 power weapon",
+    "The Dominion Superior’s boltgun can be replaced with one of the following: ◦ 1 bolt pistol ◦ 1 combi-weapon ◦ 1 condemnor boltgun ◦ 1 inferno pistol ◦ 1 Ministorum hand flamer ◦ 1 plasma pistol"
+  ],
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "1st to 2nd",
+        "options": [
+          {
+            "models": 10,
+            "pts": 100,
+            "change": "+10"
+          }
+        ]
+      },
+      {
+        "applies_to": "3rd+",
+        "options": [
+          {
+            "models": 10,
+            "pts": 110,
+            "change": "+10"
+          }
+        ]
+      }
+    ],
+    "wargear_costs": [
+      {
+        "item": "Meltagun",
+        "per": "model",
+        "pts": 5
+      }
+    ],
+    "community_base": [
+      {
+        "models": 10,
+        "pts": 100
+      }
+    ],
+    "community_escalation": {
+      "extra_pts": 10,
+      "after_n_units": 2
+    }
+  },
+  "fluff": "Dominion Squads strike as swift and furious as lightning, clearing bunkers, capturing strategic locations and blunting counterattacks with vicious salvoes from their flamers and meltaguns. They are aggressive but not impetuous, matching their desire to kill with an awareness of tactical values and bringing righteousness where needed most."
+}

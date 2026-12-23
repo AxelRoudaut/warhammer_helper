@@ -1,0 +1,164 @@
+{
+  "name": "Intranzia Fraye",
+  "file": "intranzia_fraye.json",
+  "keywords": [
+    "Vehicle",
+    "Walker",
+    "Imperium",
+    "Character",
+    "Penitent",
+    "Epic Hero",
+    "Intranzia Fraye"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "60mm",
+  "profiles": [
+    {
+      "name": "Intranzia Fraye",
+      "M": "8\"",
+      "T": "7",
+      "SV": "3+",
+      "W": "8",
+      "LD": "6+",
+      "OC": "3"
+    }
+  ],
+  "invulnerable_save": "4+",
+  "ranged_weapons": [
+    {
+      "name": "Heavy bolter",
+      "profiles": [
+        {
+          "range": "36\"",
+          "A": "3",
+          "BS": "2+",
+          "S": "5",
+          "AP": "-1",
+          "D": "2",
+          "keywords": [
+            "Sustained Hits 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ministorum heavy flamer",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "6",
+          "AP": "-1",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Melta missile array",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "2",
+          "BS": "2+",
+          "S": "9",
+          "AP": "-2",
+          "D": "D3",
+          "keywords": [
+            "Melta 2"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Throne of Blame",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "4+",
+          "S": "6",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Extra Attacks"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mace of Saint Praxedes",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "2+",
+          "S": "6",
+          "AP": "-2",
+          "D": "2",
+          "keywords": [
+            "Sustained Hits 1"
+          ]
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Deadly Demise 1",
+      "Feel No Pain 5+"
+    ],
+    "faction": [
+      "Acts of Faith",
+      "Strategic Commander"
+    ],
+    "unit": [
+      {
+        "name": "Righteous Denunciation",
+        "text": "At the start of the Fight phase, each enemy unit within 6\" of this model must take a Battle‑shock test, subtracting 1 from that test."
+      },
+      {
+        "name": "Judged for Execution",
+        "text": "At the end of your Movement phase, you can select one enemy unit within 18\" of and visible to this model. Until the start of your next Command phase, each time a friendly **ADEPTA SORORITAS** model makes an attack that targets that enemy unit, that attack has the **[LETHAL HITS]** ability."
+      }
+    ]
+  },
+  "composition": [
+    " 1 Intranzia Fraye – EPIC HERO",
+    "This model is equipped with: 2 heavy bolters, 2 Ministorum heavy flamers; 1 melta missile array; 1 Mace of Saint Praxedes; 1 Throne of Blame."
+  ],
+  "loadout": "",
+  "wargear_options": [],
+  "wargear_options_text": [
+    "None"
+  ],
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 1,
+            "pts": 155,
+            "change": "+20"
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 1,
+        "pts": 155
+      }
+    ]
+  },
+  "fluff": "Riding into battle atop her Throne of Blame, Intranzia Fraye smites the unclean while bellowing vox-amplified condemnations. Enemies singled out for her judgement become the focus of her sisters’ ire, the Adepta Sororitas striving furiously to purge these heretics lest they themselves be judged and punished by their intolerant Dogmata Superior."
+}

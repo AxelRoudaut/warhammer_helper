@@ -1,0 +1,159 @@
+{
+  "name": "Palatine",
+  "file": "palatine.json",
+  "keywords": [
+    "Infantry",
+    "Character",
+    "Grenades",
+    "Imperium",
+    "Palatine"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "32mm",
+  "profiles": [
+    {
+      "name": "Palatine",
+      "M": "6\"",
+      "T": "3",
+      "SV": "3+",
+      "W": "4",
+      "LD": "7+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "4+",
+  "ranged_weapons": [
+    {
+      "name": "Bolt Pistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "2+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Plasma pistol",
+      "profiles": [
+        {
+          "profile": "Standard",
+          "range": "12\"",
+          "A": "1",
+          "BS": "2+",
+          "S": "7",
+          "AP": "-2",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "profile": "Supercharge",
+          "range": "12\"",
+          "A": "1",
+          "BS": "2+",
+          "S": "8",
+          "AP": "-3",
+          "D": "2",
+          "keywords": [
+            "Pistol",
+            "Hazardous"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Palatine blade",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "2+",
+          "S": "4",
+          "AP": "-2",
+          "D": "2",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Leader"
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Fury of the Righteous",
+        "text": "While this model is leading a unit, weapons equipped by models in that unit have the **[LETHAL HITS]** ability."
+      },
+      {
+        "name": "Rapturous Blows",
+        "text": "Each time this model’s unit is selected to fight, you can discard 1 Miracle dice. If you do, until the end of the phase, each time a melee attack made by this model scores a wound, the target of that attack suffers 1 mortal wound in addition to any normal damage."
+      }
+    ]
+  },
+  "composition": [
+    "1 Palatine"
+  ],
+  "loadout": "This model is equipped with: bolt pistol; Palatine blade.",
+  "wargear_options": [
+    {
+      "instruction": "This model’s bolt pistol can be replaced with 1 plasma pistol.",
+      "options": [
+        {
+          "name": "Plasma pistol",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "This model’s bolt pistol can be replaced with 1 plasma pistol."
+  ],
+  "attachment": {
+    "role": "leader",
+    "can_attach_to": [
+      "Battle Sisters Squad",
+      "Celestian Insidiants",
+      "Celestian Sacresants",
+      "Dominion Squad",
+      "Retributor Squad",
+      "Sisters Novitiate Squad"
+    ],
+    "datasheet_text": "This model can be attached to the following units:\n- **BATTLE SISTERS SQUAD**\n- **CELESTIAN INSIDIANTS**\n- **CELESTIAN SACRESANTS**\n- **CRUSADERS**\n- **DOMINION SQUAD**\n- **RETRIBUTOR SQUAD**\n- **SISTERS NOVITIATE SQUAD**"
+  },
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 1,
+            "pts": 50
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 1,
+        "pts": 50
+      }
+    ]
+  },
+  "fluff": "Palatines are highly capable and experienced commanders of Adepta Sororitas Missions. Unshakeable of faith and purpose, they are exemplars of the Imperial Creed. Their powerful belief inspires the zealous warriors they lead to victory."
+}

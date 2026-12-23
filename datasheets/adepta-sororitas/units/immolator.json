@@ -1,0 +1,219 @@
+{
+  "name": "Immolator",
+  "file": "immolator.json",
+  "keywords": [
+    "Vehicle",
+    "Smoke",
+    "Transport",
+    "Dedicated Transport",
+    "Imperium",
+    "Immolator",
+    "Frame"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "Hull",
+  "profiles": [
+    {
+      "name": "Immolator",
+      "M": "12\"",
+      "T": "10",
+      "SV": "3+",
+      "W": "11",
+      "LD": "7+",
+      "OC": "2"
+    }
+  ],
+  "invulnerable_save": "6+",
+  "ranged_weapons": [
+    {
+      "name": "Twin heavy bolter",
+      "profiles": [
+        {
+          "range": "36\"",
+          "A": "3",
+          "BS": "3+",
+          "S": "5",
+          "AP": "-1",
+          "D": "2",
+          "keywords": [
+            "Twin-linked",
+            "Sustained Hits 2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Heavy bolter",
+      "profiles": [
+        {
+          "range": "36\"",
+          "A": "3",
+          "BS": "3+",
+          "S": "5",
+          "AP": "-1",
+          "D": "2",
+          "keywords": [
+            "Sustained Hits 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hunter-killer missile",
+      "profiles": [
+        {
+          "range": "48\"",
+          "A": "1",
+          "BS": "2+",
+          "S": "14",
+          "AP": "-3",
+          "D": "D6",
+          "keywords": [
+            "One Shot"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Immolation flamers",
+      "profiles": [
+        {
+          "range": "18\"",
+          "A": "2D6",
+          "BS": "-",
+          "S": "6",
+          "AP": "-1",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Twin multi-melta",
+      "profiles": [
+        {
+          "range": "18\"",
+          "A": "2",
+          "BS": "3+",
+          "S": "9",
+          "AP": "-4",
+          "D": "D6",
+          "keywords": [
+            "Twin-linked",
+            "Melta 2"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Armoured tracks",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "4+",
+          "S": "6",
+          "AP": "0",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Deadly Demise D3"
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Purge and Cleanse",
+        "text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the phase, that enemy unit cannot have the Benefit of Cover."
+      }
+    ]
+  },
+  "transport": "This model has a transport capacity of 6 **ADEPTA SORORITAS INFANTRY** models. It cannot transport **JUMP PACK** models or the **TRIUMPH OF SAINT KATHERINE**.\n\nAt the start of the Declare Battle Formations step, you can select one **Battle Sisters Squad**, **Dominion Squad** or **Sisters Novitiate Squad** from your army. If you do, that unit is split into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units. If you are splitting a unit that has the Cherub ability, only one of the new units can use that ability during the battle – make a note of which of the new units this will be). One of these units must start the battle embarked within this TRANSPORT; the other can start the battle embarked within another TRANSPORT, or it can be deployed as a separate unit.’",
+  "composition": [
+    "1 Immolator"
+  ],
+  "loadout": "This model is equipped with: heavy bolter; immolation flamers; armoured tracks.",
+  "wargear_options": [
+    {
+      "instruction": "This model’s immolation flamers can be replaced with one of the following:",
+      "options": [
+        {
+          "name": "Twin heavy bolter",
+          "pts": 0
+        },
+        {
+          "name": "Twin multi-melta",
+          "pts": 15
+        }
+      ]
+    },
+    {
+      "instruction": "This model can be equipped with 1 hunter-killer missile.",
+      "options": [
+        {
+          "name": "Hunter-killer missile",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "This model can be equipped with 1 hunter-killer missile.",
+    "This model’s immolation flamers can be replaced with one of the following: ◦ 1 twin heavy bolter ◦ 1 twin multi-melta"
+  ],
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "1st to 3rd",
+        "options": [
+          {
+            "models": 1,
+            "pts": 110,
+            "change": "+10"
+          }
+        ]
+      },
+      {
+        "applies_to": "4th+",
+        "options": [
+          {
+            "models": 1,
+            "pts": 125,
+            "change": "+10"
+          }
+        ]
+      }
+    ],
+    "wargear_costs": [
+      {
+        "item": "Twin Multi-melta",
+        "per": "model",
+        "pts": 15
+      }
+    ],
+    "community_base": [
+      {
+        "models": 1,
+        "pts": 110
+      }
+    ],
+    "community_escalation": {
+      "extra_pts": 15,
+      "after_n_units": 3
+    }
+  },
+  "fluff": "This Rhino variant has an aggressive machine spirit and an elaborate turret with a powerful weapons system; this makes it ideal for rapid advances to clear enemy strongpoints, providing fire support for the troops it transports to battle and acting as an outrider escort for armoured columns."
+}

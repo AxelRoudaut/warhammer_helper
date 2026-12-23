@@ -1,0 +1,111 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Player Name: axL
+List Name: Host of the Penitent
+Factions Used: Adepta Sororitas
+Army Points: 1490
+Army Enhancements (list on which model): Refrain of Enduring Faith (on Ministorum Priest), Catechism of Divine Penitence (on Canoness)
+Disposition: Purge the Foe
+Detachment(s): Penitent Host
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ATTACHED UNITS:
+Ministorum Priest + Arco-flagellants (205 pts)
+  Ministorum Priest (65 pts)
+    • Zealot's vindictor
+    • Enhancement: Refrain of Enduring Faith
+  Arco-flagellants (140 pts)
+    • 10x Arco-flagellant
+      • 10x Arco-flails
+
+Ministorum Priest + Arco-flagellants (190 pts)
+  Ministorum Priest (50 pts)
+    • Zealot's vindictor
+  Arco-flagellants (140 pts)
+    • 10x Arco-flagellant
+      • 10x Arco-flails
+
+Canoness + Repentia Squad (225 pts)
+  Canoness (75 pts)
+    • Blessed blade
+    • Condemnor boltgun
+    • Warlord
+    • Enhancement: Catechism of Divine Penitence
+  Repentia Squad (150 pts)
+    • Repentia Superior
+      • Bolt pistol
+      • Neural whips
+    • 9x Sister Repentia
+      • 9x Penitent eviscerator
+
+
+CHARACTERS:
+Intranzia Fraye (155 pts)
+  • 2x Heavy bolter
+  • Mace of Saint Praxedes
+  • Melta missile array
+  • 2x Ministorum heavy flamer
+  • Throne of Blame
+
+
+BATTLELINE:
+Battle Sisters Squad (100 pts)
+  • 6x Battle Sister
+    • 6x Bolt pistol
+    • 6x Boltgun
+    • 6x Close combat weapon
+  • Battle Sister w/ Simulacrum Imperialis
+    • Bolt pistol
+    • Boltgun
+    • Close combat weapon
+    • Simulacrum Imperialis
+  • Battle Sister w/ Special Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Ministorum flamer
+  • Battle Sister w/ Special or Heavy Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Ministorum heavy flamer
+  • Sister Superior
+    • Bolt pistol
+    • Close combat weapon
+    • Plasma pistol
+    • Power weapon
+
+
+DEDICATED TRANSPORTS:
+Sororitas Rhino (75 pts)
+  • Armoured tracks
+  • Hunter-killer missile
+  • Storm bolter
+
+Immolator (110 pts)
+  • Armoured tracks
+  • Heavy bolter
+  • Hunter-killer missile
+  • Immolation flamers
+
+
+OTHER DATASHEETS:
+Repentia Squad (150 pts)
+  • Repentia Superior
+    • Bolt pistol
+    • Neural whips
+  • 9x Sister Repentia
+    • 9x Penitent eviscerator
+
+Penitent Engines (140 pts)
+  • 2x Penitent Engine
+    • 2x Penitent flamers
+    • 2x Twin penitent buzz-blades
+
+Mortifiers (140 pts)
+  • 2x Mortifier
+    • 4x Heavy bolter
+    • 2x Twin penitent buzz-blades
+    • 1x Anchorite sarcophagus
+
+
+NOTES:
+  • Embarked at start: Sororitas Rhino: Canoness + Repentia Squad (11 models)
+  • Embarked at start: Immolator: half of the Battle Sisters Squad (split by the Immolator ability)

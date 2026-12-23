@@ -1,0 +1,303 @@
+{
+  "name": "Sisters Novitiate Squad",
+  "file": "sisters_novitiate_squad.json",
+  "keywords": [
+    "Infantry",
+    "Grenades",
+    "Imperium",
+    "Sisters Novitiate Squad"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "Novitiate Superior: 32mm\nSister Novitiate: 28.5mm",
+  "profiles": [
+    {
+      "name": "Novitiate Superior",
+      "M": "6\"",
+      "T": "3",
+      "SV": "3+",
+      "W": "1",
+      "LD": "7+",
+      "OC": "2"
+    },
+    {
+      "name": "Sister Novitiate",
+      "M": "6\"",
+      "T": "3",
+      "SV": "4+",
+      "W": "1",
+      "LD": "8+",
+      "OC": "2"
+    }
+  ],
+  "invulnerable_save": "6+",
+  "ranged_weapons": [
+    {
+      "name": "Bolt pistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Plasma pistol",
+      "profiles": [
+        {
+          "profile": "Standard",
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "7",
+          "AP": "-2",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "profile": "Supercharge",
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "8",
+          "AP": "-3",
+          "D": "2",
+          "keywords": [
+            "Pistol",
+            "Hazardous"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ministorum flamer",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "5",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Autogun",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "3",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Rapid Fire 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Autopistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "3",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Boltgun",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Rapid Fire 1"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Power weapon",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "2",
+          "WS": "4+",
+          "S": "4",
+          "AP": "-2",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "Novitiate melee weapons",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "2",
+          "WS": "4+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "Close combat weapon",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "1",
+          "WS": "4+",
+          "S": "3",
+          "AP": "0",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Infiltrators"
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Impetuous Fervour",
+        "text": "Each time a model in this unit makes an attack, re-roll a Hit roll of 1. If the target of that attack is an enemy unit within range of an objective marker, you can re-roll the Hit roll instead."
+      }
+    ],
+    "wargear": [
+      {
+        "name": "Sacred Banner",
+        "text": "You can re-roll Advance and Charge rolls made for the bearer’s unit."
+      },
+      {
+        "name": "Simulacrum Imperialis",
+        "text": "At the end of your Command phase, for each objective marker you control that has one or more units from your army with this ability within range of it, roll one D6: on a 4+, you gain 1 Miracle dice showing a value equal to that result."
+      }
+    ]
+  },
+  "composition": [
+    "1 Novitiate Superior",
+    "9 Sisters Novitiate"
+  ],
+  "loadout": "The Novitiate Superior is equipped with: bolt pistol; boltgun; close combat weapon.\nEach Sister Novitiate is equipped with: autopistol; autogun; close combat weapon.",
+  "wargear_options": [
+    {
+      "instruction": "The Novitiate Superior’s bolt pistol and boltgun can be replaced with one of the following: \n◦ 1 bolt pistol and 1 power weapon\n◦ 1 plasma pistol and 1 power weapon",
+      "options": [
+        {
+          "name": "Bolt pistol",
+          "pts": 0
+        },
+        {
+          "name": "Power weapon",
+          "pts": 0
+        },
+        {
+          "name": "Plasma pistol",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "1 Sister Novitiate’s autogun can be replaced with 1 sacred banner.",
+      "options": [
+        {
+          "name": "Sacred Banner",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "1 Sister Novitiate’s autogun can be replaced with 1 simulacrum imperialis.",
+      "options": [
+        {
+          "name": "Simulacrum Imperialis",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "Up to 2 Sisters Novitiate can each have their autogun replaced with 1 Ministorum flamer.",
+      "options": [
+        {
+          "name": "Ministorum flamer",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "Any number of Sisters Novitiate can each have their autogun and close combat weapon replaced with 1 Novitiate melee weapons.",
+      "options": [
+        {
+          "name": "Novitiate melee weapons",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "Any number of Sisters Novitiate can each have their autogun and close combat weapon replaced with 1 Novitiate melee weapons.",
+    "Up to 2 Sisters Novitiate can each have their autogun replaced with 1 Ministorum flamer.",
+    "1 Sister Novitiate’s autogun can be replaced with 1 simulacrum imperialis.",
+    "1 Sister Novitiate’s autogun can be replaced with 1 sacred banner.",
+    "The Novitiate Superior’s bolt pistol and boltgun can be replaced with one of the following: ◦ 1 bolt pistol and 1 power weapon ◦ 1 plasma pistol and 1 power weapon"
+  ],
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 10,
+            "pts": 90
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 10,
+        "pts": 90
+      }
+    ]
+  },
+  "fluff": "Sisters Novitiate are young recruits to the Adepta Sororitas. Trained by the Drill Abbots of the Schola Progenium, they are assigned to an Order Militant to gain combat experience and prove their mettle in the crucible of war."
+}

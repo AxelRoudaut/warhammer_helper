@@ -1,0 +1,192 @@
+{
+  "name": "Exorcist",
+  "file": "exorcist.json",
+  "keywords": [
+    "Vehicle",
+    "Smoke",
+    "Imperium",
+    "Exorcist",
+    "Frame"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "Hull",
+  "profiles": [
+    {
+      "name": "Exorcist",
+      "M": "10\"",
+      "T": "10",
+      "SV": "3+",
+      "W": "11",
+      "LD": "7+",
+      "OC": "3"
+    }
+  ],
+  "invulnerable_save": "6+",
+  "ranged_weapons": [
+    {
+      "name": "Heavy bolter",
+      "profiles": [
+        {
+          "range": "36\"",
+          "A": "3",
+          "BS": "3+",
+          "S": "5",
+          "AP": "-1",
+          "D": "2",
+          "keywords": [
+            "Sustained Hits 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hunter-killer missile",
+      "profiles": [
+        {
+          "range": "48\"",
+          "A": "1",
+          "BS": "2+",
+          "S": "14",
+          "AP": "-3",
+          "D": "D6",
+          "keywords": [
+            "One Shot"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Exorcist missile launcher",
+      "profiles": [
+        {
+          "range": "36\"",
+          "A": "D6+2",
+          "BS": "3+",
+          "S": "10",
+          "AP": "-3",
+          "D": "D6",
+          "keywords": [
+            "Indirect Fire"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Exorcist conflagration rockets",
+      "profiles": [
+        {
+          "range": "36\"",
+          "A": "3D6",
+          "BS": "3+",
+          "S": "6",
+          "AP": "-1",
+          "D": "1",
+          "keywords": [
+            "Indirect Fire",
+            "Ignores Cover",
+            "Blast"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Armoured tracks",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "4+",
+          "S": "6",
+          "AP": "0",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Deadly Demise D3"
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Devastating Refrain",
+        "text": "In your Shooting phase, after this model has shot, if one or more of those attacks made with an Indirect Fire weapon scored a hit against an enemy unit, that unit must take a Battle-shock test. Each time such an attack destroys an enemy model that has the Deadly Demise ability, that models Deadly Demise ability inflicts mortal wounds on a D6 roll of 5+ instead of on a 6."
+      }
+    ],
+    "damaged": {
+      "range": "1-4 WOUNDS REMAINING",
+      "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+    }
+  },
+  "composition": [
+    "1 Exorcist"
+  ],
+  "loadout": "This model is equipped with: Exorcist missile launcher; heavy bolter; armoured tracks.",
+  "wargear_options": [
+    {
+      "instruction": "This model’s Exorcist missile launcher can be replaced with 1 Exorcist conflagration rockets.",
+      "options": [
+        {
+          "name": "Exorcist conflagration rockets",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "This model can be equipped with 1 hunter-killer missile.",
+      "options": [
+        {
+          "name": "Hunter-killer missile",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "This model can be equipped with 1 hunter-killer missile.",
+    "This model’s Exorcist missile launcher can be replaced with 1 Exorcist conflagration rockets."
+  ],
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "1st to 2nd",
+        "options": [
+          {
+            "models": 1,
+            "pts": 180,
+            "change": "+5"
+          }
+        ]
+      },
+      {
+        "applies_to": "3rd+",
+        "options": [
+          {
+            "models": 1,
+            "pts": 220,
+            "change": "+5"
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 1,
+        "pts": 180
+      }
+    ],
+    "community_escalation": {
+      "extra_pts": 40,
+      "after_n_units": 2
+    }
+  },
+  "fluff": "Every flurry of notes performed by the Exorcist’s artillerist inloads targeting solutions and impact coordinates so that thrice-blessed rocket volleys bombard the enemy. More than artillery tanks, Exorcists are mobile shrines to the magnificence of the Emperor that project inspirational battle canticles."
+}

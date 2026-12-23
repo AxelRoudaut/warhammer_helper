@@ -1,0 +1,119 @@
+{
+  "name": "Dogmata",
+  "file": "dogmata.json",
+  "keywords": [
+    "Infantry",
+    "Grenades",
+    "Character",
+    "Imperium",
+    "Dogmata"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "32mm",
+  "profiles": [
+    {
+      "name": "Dogmata",
+      "M": "6\"",
+      "T": "3",
+      "SV": "3+",
+      "W": "3",
+      "LD": "6+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "6+",
+  "ranged_weapons": [
+    {
+      "name": "Bolt pistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Mace of the righteous",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "3+",
+          "S": "5",
+          "AP": "-2",
+          "D": "2",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Support"
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Executioner of Heretics",
+        "text": "While an enemy unit is within 6\" of this model, worsen the Leadership characteristic of models in that unit by 1."
+      },
+      {
+        "name": "Unflinching Determination",
+        "text": "While this model is leading a unit, add 1 to the Objective Control characteristic of models in that unit."
+      }
+    ]
+  },
+  "composition": [
+    "1 Dogmata"
+  ],
+  "loadout": "This model is equipped with: bolt pistol; mace of the righteous.",
+  "wargear_options": [],
+  "wargear_options_text": [
+    "None"
+  ],
+  "attachment": {
+    "role": "support",
+    "can_attach_to": [
+      "Battle Sisters Squad",
+      "Celestian Insidiants",
+      "Celestian Sacresants",
+      "Dominion Squad",
+      "Retributor Squad"
+    ],
+    "datasheet_text": "This model can be attached to the following units:\n- **BATTLE SISTERS SQUAD**\n- **CELESTIAN INSIDIANTS**\n- **CELESTIAN SACRESANTS**\n- **CRUSADERS**\n- **DOMINION SQUAD**\n- **RETRIBUTOR SQUAD**"
+  },
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 1,
+            "pts": 35,
+            "change": "-10"
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 1,
+        "pts": 35
+      }
+    ]
+  },
+  "fluff": "With watchful eyes, the Sisters Dogmata seek out infractions in their Order. Feared and respected equally, Dogmatas can condemn a Sister to the Repentia with a single word. With shouted prayers and swings of their maces, they demonstrate the path of righteousness, showing what the Sisters should expect if they fail in their duties."
+}

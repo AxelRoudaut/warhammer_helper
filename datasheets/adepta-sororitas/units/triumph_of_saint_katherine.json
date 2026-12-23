@@ -1,0 +1,151 @@
+{
+  "name": "Triumph of Saint Katherine",
+  "file": "triumph_of_saint_katherine.json",
+  "keywords": [
+    "Infantry",
+    "Grenades",
+    "Character",
+    "Epic Hero",
+    "Imperium",
+    "Triumph of Saint Katherine"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "120 x 92mm Oval Base",
+  "profiles": [
+    {
+      "name": "Triumph of Saint Katherine",
+      "M": "6\"",
+      "T": "3",
+      "SV": "3+",
+      "W": "18",
+      "LD": "6+",
+      "OC": "6"
+    }
+  ],
+  "invulnerable_save": "4+",
+  "ranged_weapons": [
+    {
+      "name": "Bolt pistols",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "6",
+          "BS": "2+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Relic weapons",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "18",
+          "WS": "2+",
+          "S": "5",
+          "AP": "-2",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Leader"
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Relics of the Matriarchs",
+        "text": "At the start of the battle round, select up to two of the abilities in the Relics of the Matriarchs section. Until the start of the next battle round, this model has those abilities."
+      },
+      {
+        "name": "Solemn Procession",
+        "text": "Each time you gain 1 Miracle dice at the start of your turn, if this model is on the battlefield, do not roll one D6 to determine the value of that Miracle dice; it has a value of 6."
+      }
+    ],
+    "damaged": {
+      "range": "1-6 WOUNDS REMAINING",
+      "text": "While this model has 1-6 wounds remaining, the Attacks characteristics of all of its weapons are halved, and you can only select one ability when using its Relics of the Matriarchs ability, instead of up to two."
+    },
+    "ability_groups": [
+      {
+        "name": "Relics of the Matriarchs",
+        "abilities": [
+          {
+            "name": "The Fiery Heart (Aura)",
+            "text": "While a friendly **ADEPTA SORORITAS** unit is within 6\" of this model, add 2\" to that unit’s Move characteristic and add 1 to Advance and Charge rolls made for that unit."
+          },
+          {
+            "name": "Censer of the Sacred Rose (Aura)",
+            "text": "While a friendly **ADEPTA SORORITAS** unit is within 6\" of this model, you can re-roll Battle-shock tests taken for that unit."
+          },
+          {
+            "name": "Simulacrum of the Ebon Chalice (Aura)",
+            "text": "While a friendly **ADEPTA SORORITAS** unit is within 6\" of this model, that unit can perform up to two Acts of Faith per phase, instead of only one."
+          },
+          {
+            "name": "Simulacrum of the Argent Shroud (Aura)",
+            "text": "While a friendly **ADEPTA SORORITAS** unit is within 6\" of this model, each time a model in that unit makes a ranged attack, re-roll a Wound roll of 1."
+          },
+          {
+            "name": "Icon of the Valorous Heart (Aura)",
+            "text": "While a friendly **ADEPTA SORORITAS** unit is within 6\" of this model, models in that unit have the Feel No Pain 6+ ability."
+          },
+          {
+            "name": "Petals of the Bloody Rose (Aura)",
+            "text": "While a friendly **ADEPTA SORORITAS** unit is within 6\" of this model, improve the Armour Penetration characteristic of melee weapons equipped by models in that unit by 1."
+          }
+        ]
+      }
+    ]
+  },
+  "composition": [
+    "1 Triumph of Saint Katherine – EPIC HERO"
+  ],
+  "loadout": "This model is equipped with: bolt pistols; relic weapons.",
+  "wargear_options": [],
+  "wargear_options_text": [
+    "None"
+  ],
+  "attachment": {
+    "role": "leader",
+    "can_attach_to": [
+      "Battle Sisters Squad"
+    ],
+    "datasheet_text": "This model can be attached to the following units:\n- **BATTLE SISTERS SQUAD**\n- **CRUSADERS**"
+  },
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 1,
+            "pts": 260,
+            "change": "+15"
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 1,
+        "pts": 260
+      }
+    ]
+  },
+  "fluff": "At the centre of the Triumph is the blessed bier upon which lie the mortal remains of Saint Katherine beneath the sconce containing her fiery heart. Wherever the Triumph goes, the Emperor’s radiance goes with it. The glory of the martyred Matriarch spreads, and Battle Sisters fill with conviction to purge the foes of Mankind."
+}

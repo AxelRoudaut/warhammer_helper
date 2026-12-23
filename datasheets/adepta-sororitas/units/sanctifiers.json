@@ -1,0 +1,338 @@
+{
+  "name": "Sanctifiers",
+  "file": "sanctifiers.json",
+  "keywords": [
+    "Infantry",
+    "Grenades",
+    "Imperium",
+    "Sanctifiers"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "25mm",
+  "profiles": [
+    {
+      "name": "Miraculist",
+      "M": "6\"",
+      "T": "3",
+      "SV": "6+",
+      "W": "1",
+      "LD": "7+",
+      "OC": "1"
+    },
+    {
+      "name": "Salvationist",
+      "M": "6\"",
+      "T": "3",
+      "SV": "6+",
+      "W": "1",
+      "LD": "7+",
+      "OC": "1"
+    },
+    {
+      "name": "Death Cult Assassin",
+      "M": "6\"",
+      "T": "3",
+      "SV": "6+",
+      "W": "1",
+      "LD": "7+",
+      "OC": "1"
+    },
+    {
+      "name": "Missionary",
+      "M": "6\"",
+      "T": "3",
+      "SV": "6+",
+      "W": "1",
+      "LD": "7+",
+      "OC": "1"
+    },
+    {
+      "name": "Sanctifier",
+      "M": "6\"",
+      "T": "3",
+      "SV": "6+",
+      "W": "1",
+      "LD": "7+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "5+",
+  "ranged_weapons": [
+    {
+      "name": "Plasma gun",
+      "profiles": [
+        {
+          "profile": "Standard",
+          "range": "24\"",
+          "A": "1",
+          "BS": "4+",
+          "S": "7",
+          "AP": "-2",
+          "D": "1",
+          "keywords": [
+            "Rapid Fire 1"
+          ]
+        },
+        {
+          "profile": "Supercharge",
+          "range": "24\"",
+          "A": "1",
+          "BS": "4+",
+          "S": "8",
+          "AP": "-3",
+          "D": "2",
+          "keywords": [
+            "Rapid Fire 1",
+            "Hazardous"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Meltagun",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "4+",
+          "S": "9",
+          "AP": "-4",
+          "D": "D6",
+          "keywords": [
+            "Melta 2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ministorum flamer",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "5",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ministorum hand flamer",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Pistol",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Holy fire",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "6",
+          "AP": "-1",
+          "D": "2",
+          "keywords": [
+            "Torrent",
+            "One Shot",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Close combat weapon",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "2",
+          "WS": "3+",
+          "S": "3",
+          "AP": "0",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "Burning hands",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "1",
+          "WS": "2+",
+          "S": "6",
+          "AP": "-2",
+          "D": "3",
+          "keywords": [
+            "Devastating Wounds"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Death Cult blades",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "2+",
+          "S": "4",
+          "AP": "-2",
+          "D": "1",
+          "keywords": [
+            "Precision"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sanctifier melee weapon",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "3+",
+          "S": "3",
+          "AP": "0",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Scouts 6\""
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Ministorum Sermon",
+        "text": "While this unit contains a **MINISTORUM PRIEST**, melee weapons equipped by models in this unit have the **[SUSTAINED HITS 1]** ability."
+      },
+      {
+        "name": "Cherub",
+        "text": "Once per battle, after this unit has performed an Act of Faith, you gain 1 Miracle dice.\n\n***Designer’s Note:** Place a Cherub token next to the unit, removing it once this ability has been used.*"
+      }
+    ],
+    "wargear": [
+      {
+        "name": "Simulacrum Imperialis",
+        "text": "At the end of your Command phase, for each objective marker you control that has one or more units from your army with this ability within range of it, roll one D6: on a 4+, you gain 1 Miracle dice showing a value equal to that result."
+      },
+      {
+        "name": "Salvationist Medikit",
+        "text": "In your Command phase, if the bearer is on the battlefield, you can return up to D3 destroyed models (excluding **CHARACTER** models) to this unit."
+      }
+    ],
+    "special": [
+      {
+        "name": "Attached Unit",
+        "text": "If a **MINISTORUM PRIEST** from your army with the Leader ability can be attached to a **BATTLE SISTERS SQUAD**, it can be attached to this unit instead. If a **MINISTORUM PRIEST** from your army is attached to this unit during the Declare Battle Formations step, that model gains the Scouts 6\" ability."
+      }
+    ]
+  },
+  "composition": [
+    "1 Miraculist",
+    "1 Salvationist",
+    "1 Death Cult Assassin",
+    "2 Missionaries",
+    "4 Sanctifiers"
+  ],
+  "loadout": "The Miraculist is equipped with: holy fire; burning hands.\nThe Salvationist is equipped with: close combat weapon; Salvationist medikit.\nThe Death Cult Assassin is equipped with: Death Cult blades.\n1 Missionary is equipped with: plasma gun; Sanctifier melee weapon.\n1 Missionary is equipped with: Ministorum flamer; Sanctifier melee weapon.\nEvery Sanctifier is equipped with: Ministorum hand flamer; Sanctifier melee weapon.",
+  "wargear_options": [
+    {
+      "instruction": "1 Missionary model can have its 1 plasma gun replaced with 1 meltagun.",
+      "options": [
+        {
+          "name": "Meltagun",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "1 Missionary model equipped with 1 plasma gun can be equipped with 1 holy fire (this model’s plasma gun cannot be replaced).",
+      "options": [
+        {
+          "name": "Holy fire",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "1 Sanctifier model can have its 1 Sanctifier melee weapon replaced with 1 Ministorum hand flamer and 1 close combat weapon.",
+      "options": [
+        {
+          "name": "Ministorum hand flamer",
+          "pts": 0
+        },
+        {
+          "name": "Close combat weapon",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "1 Sanctifier model can have its 1 Sanctifier melee weapon replaced with 1 close combat weapon and 1 simulacrum imperialis.",
+      "options": [
+        {
+          "name": "Close combat weapon",
+          "pts": 0
+        },
+        {
+          "name": "Simulacrum Imperialis",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "1 Sanctifier model can have its 1 Sanctifier melee weapon replaced with 1 close combat weapon and 1 simulacrum imperialis.",
+    "1 Sanctifier model can have its 1 Sanctifier melee weapon replaced with 1 Ministorum hand flamer and 1 close combat weapon.",
+    "1 Missionary model equipped with 1 plasma gun can be equipped with 1 holy fire (this model’s plasma gun cannot be replaced).",
+    "1 Missionary model can have its 1 plasma gun replaced with 1 meltagun."
+  ],
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 9,
+            "pts": 110
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 9,
+        "pts": 110
+      }
+    ]
+  }
+}

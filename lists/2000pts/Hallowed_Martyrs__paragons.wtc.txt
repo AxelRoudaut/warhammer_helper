@@ -1,0 +1,158 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Player Name: axL
+List Name: Martyrs Gunline
+Factions Used: Adepta Sororitas
+Army Points: 2000
+Army Enhancements (list on which model): Saintly Example (on Canoness), Through Suffering, Strength (on Palatine)
+Disposition: Priority Assets
+Detachment(s): Hallowed Martyrs
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ATTACHED UNITS:
+Morvenn Vahl + Paragon Warsuits (445 pts)
+  Morvenn Vahl (245 pts)
+    • Fidelis
+    • Lance of Illumination
+    • Paragon missile launcher
+    • Warlord
+  Paragon Warsuits (200 pts)
+    • Paragon Superior
+      • Bolt pistol
+      • Multi-melta
+      • Paragon storm bolters
+      • Paragon war blade
+    • 2x Paragon Warsuit
+      • 2x Bolt pistol
+      • 2x Multi-melta
+      • 2x Paragon storm bolters
+      • 2x Paragon war blade
+
+Canoness + Hospitaller + Dominion Squad (255 pts)
+  Canoness (70 pts)
+    • Plasma pistol
+    • Power weapon
+    • Rod of Office
+    • Enhancement: Saintly Example
+  Hospitaller (65 pts)
+    • Bolt pistol
+    • Chirurgeon's tools
+  Dominion Squad (120 pts)
+    • 4x Dominion
+      • 4x Bolt pistol
+      • 4x Boltgun
+      • 4x Close combat weapon
+    • Dominion w/ Simulacrum Imperialis
+      • Bolt pistol
+      • Boltgun
+      • Close combat weapon
+      • Simulacrum Imperialis
+    • 4x Dominion w/ Special Weapon
+      • 4x Bolt pistol
+      • 4x Close combat weapon
+      • 4x Meltagun
+    • Dominion Superior
+      • Bolt pistol
+      • Close combat weapon
+      • Plasma pistol
+      • Power weapon
+
+Palatine + Retributor Squad (200 pts)
+  Palatine (75 pts)
+    • Palatine blade
+    • Plasma pistol
+    • Enhancement: Through Suffering, Strength
+  Retributor Squad (125 pts)
+    • 4x Retributor
+      • 4x Bolt pistol
+      • 4x Close combat weapon
+      • 4x Multi-melta
+    • Retributor Superior
+      • Bolt pistol
+      • Close combat weapon
+      • Plasma pistol
+      • Power weapon
+
+Imagifier + Battle Sisters Squad (145 pts)
+  Imagifier (45 pts)
+    • Bolt pistol
+    • Boltgun
+    • Close combat weapon
+  Battle Sisters Squad (100 pts)
+    • 6x Battle Sister
+      • 6x Bolt pistol
+      • 6x Boltgun
+      • 6x Close combat weapon
+    • Battle Sister w/ Simulacrum Imperialis
+      • Bolt pistol
+      • Boltgun
+      • Close combat weapon
+      • Simulacrum Imperialis
+    • Battle Sister w/ Special Weapon
+      • Bolt pistol
+      • Close combat weapon
+      • Meltagun
+    • Battle Sister w/ Special or Heavy Weapon
+      • Bolt pistol
+      • Close combat weapon
+      • Multi-melta
+    • Sister Superior
+      • Bolt pistol
+      • Close combat weapon
+      • Plasma pistol
+      • Power weapon
+
+
+CHARACTERS:
+Intranzia Fraye (155 pts)
+  • 2x Heavy bolter
+  • Mace of Saint Praxedes
+  • Melta missile array
+  • 2x Ministorum heavy flamer
+  • Throne of Blame
+
+
+DEDICATED TRANSPORTS:
+Immolator (110 pts)
+  • Armoured tracks
+  • Heavy bolter
+  • Hunter-killer missile
+  • Immolation flamers
+
+
+OTHER DATASHEETS:
+Paragon Warsuits (200 pts)
+  • Paragon Superior
+    • Bolt pistol
+    • Multi-melta
+    • Paragon storm bolters
+    • Paragon war blade
+  • 2x Paragon Warsuit
+    • 2x Bolt pistol
+    • 2x Multi-melta
+    • 2x Paragon storm bolters
+    • 2x Paragon war blade
+
+Castigator (175 pts)
+  • Armoured tracks
+  • Castigator battle cannon
+  • 3x Heavy bolter
+  • Hunter-killer missile
+  • Storm bolter
+
+Castigator (175 pts)
+  • Armoured tracks
+  • Castigator autocannons
+  • 3x Heavy bolter
+  • Hunter-killer missile
+  • Storm bolter
+
+Mortifiers (140 pts)
+  • 2x Mortifier
+    • 4x Heavy bolter
+    • 2x Twin penitent buzz-blades
+    • 1x Anchorite sarcophagus
+
+
+NOTES:
+  • Embarked at start: Immolator: Palatine + Retributor Squad (6 models)
+  • Proxy: Castigator (proxied by Sororitas Rhino)

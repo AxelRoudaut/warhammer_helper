@@ -1,0 +1,271 @@
+{
+  "name": "Celestian Sacresants",
+  "file": "celestian_sacresants.json",
+  "keywords": [
+    "Infantry",
+    "Grenades",
+    "Imperium",
+    "Celestian Sacresants",
+    "Celestian"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "32mm",
+  "profiles": [
+    {
+      "name": "Celestian Sacresant",
+      "M": "6\"",
+      "T": "3",
+      "SV": "3+",
+      "W": "1",
+      "LD": "7+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "4+",
+  "ranged_weapons": [
+    {
+      "name": "Bolt pistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Plasma pistol",
+      "profiles": [
+        {
+          "profile": "Standard",
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "7",
+          "AP": "-2",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "profile": "Supercharge",
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "8",
+          "AP": "-3",
+          "D": "2",
+          "keywords": [
+            "Pistol",
+            "Hazardous"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inferno pistol",
+      "profiles": [
+        {
+          "range": "6\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "8",
+          "AP": "-4",
+          "D": "D3",
+          "keywords": [
+            "Pistol",
+            "Melta 2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ministorum hand flamer",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Pistol",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Hallowed mace",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "3+",
+          "S": "4",
+          "AP": "-1",
+          "D": "2",
+          "keywords": [
+            "Lethal Hits"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Anointed halberd",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "3+",
+          "S": "5",
+          "AP": "-2",
+          "D": "1",
+          "keywords": [
+            "Sustained Hits 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Spear of the faithful",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "3+",
+          "S": "5",
+          "AP": "-2",
+          "D": "2",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Sworn Protectors",
+        "text": "While an **ADEPTA SORORITAS CHARACTER** is leading this unit, each time an attack targets this unit, subtract 1 from the Wound roll."
+      }
+    ]
+  },
+  "composition": [
+    "1 Sacresant Superior",
+    "4-9 Celestian Sacresants"
+  ],
+  "loadout": "Every model is equipped with: bolt pistol; hallowed mace.",
+  "wargear_options": [
+    {
+      "instruction": "The Sacresant Superior’s hallowed mace can be replaced with 1 spear of the faithful.",
+      "options": [
+        {
+          "name": "Spear of the faithful",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "The Sacresant Superior’s bolt pistol can be replaced with one of the following:",
+      "options": [
+        {
+          "name": "Inferno pistol",
+          "pts": 0
+        },
+        {
+          "name": "Ministorum hand flamer",
+          "pts": 0
+        },
+        {
+          "name": "Plasma pistol",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "Any number of models can each have their hallowed mace replaced with 1 anointed halberd.",
+      "options": [
+        {
+          "name": "Anointed halberd",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "Any number of models can each have their hallowed mace replaced with 1 anointed halberd.",
+      "options": [
+        {
+          "name": "Anointed halberd",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "Any number of models can each have their hallowed mace replaced with 1 anointed halberd.",
+    "The Sacresant Superior’s bolt pistol can be replaced with one of the following: ◦ 1 inferno pistol ◦ 1 Ministorum hand flamer ◦ 1 plasma pistol",
+    "The Sacresant Superior’s hallowed mace can be replaced with 1 spear of the faithful."
+  ],
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "1st to 2nd",
+        "options": [
+          {
+            "models": 5,
+            "pts": 75
+          },
+          {
+            "models": 10,
+            "pts": 150
+          }
+        ]
+      },
+      {
+        "applies_to": "3rd+",
+        "options": [
+          {
+            "models": 5,
+            "pts": 85
+          },
+          {
+            "models": 10,
+            "pts": 160
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 5,
+        "pts": 75
+      },
+      {
+        "models": 10,
+        "pts": 150
+      }
+    ],
+    "community_escalation": {
+      "extra_pts": 10,
+      "after_n_units": 2
+    }
+  },
+  "fluff": "Part of the Celestian elite of the Orders Militant, Celestian Sacresants are close-combat specialists - rather than bodyguards - charged with a holy quest. Whether securing sacred relics or purging sites of the unclean, the Sacresants are relentless in their pursuit of victory."
+}

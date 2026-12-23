@@ -1,0 +1,124 @@
+{
+  "name": "Junith Eruita",
+  "file": "junith_eruita.json",
+  "keywords": [
+    "Mounted",
+    "Character",
+    "Fly",
+    "Epic Hero",
+    "Imperium",
+    "Junith Eruita"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "50mm",
+  "profiles": [
+    {
+      "name": "Junith Eruita",
+      "M": "8\"",
+      "T": "5",
+      "SV": "2+",
+      "W": "8",
+      "LD": "6+",
+      "OC": "2"
+    }
+  ],
+  "invulnerable_save": "4+",
+  "ranged_weapons": [
+    {
+      "name": "Twin Ministorum heavy flamer",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "6",
+          "AP": "-1",
+          "D": "1",
+          "keywords": [
+            "Twin-linked",
+            "Torrent",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Mace of Castigation",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "2+",
+          "S": "6",
+          "AP": "-2",
+          "D": "2",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Deadly Demise 1",
+      "Leader"
+    ],
+    "faction": [
+      "Acts of Faith",
+      "Strategic Commander"
+    ],
+    "unit": [
+      {
+        "name": "The Pulpit of Saint Holline’s Basilica",
+        "text": "This unit has **STEALTH**\nMelee attacks that target this unit have -1 to **hit rolls**"
+      },
+      {
+        "name": "Tactical Leader (Once per battle round, per army)",
+        "text": "When you target this unit with a **core stratagem**, that use is -1 CP."
+      }
+    ]
+  },
+  "composition": [
+    "1 Junith Eruita – EPIC HERO"
+  ],
+  "loadout": "This model is equipped with: twin Ministorum heavy flamer; Mace of Castigation.",
+  "wargear_options": [],
+  "wargear_options_text": [
+    "None"
+  ],
+  "attachment": {
+    "role": "leader",
+    "can_attach_to": [
+      "Battle Sisters Squad",
+      "Celestian Insidiants",
+      "Celestian Sacresants",
+      "Dominion Squad",
+      "Retributor Squad",
+      "Sisters Novitiate Squad"
+    ],
+    "datasheet_text": "This model can be attached to the following units:\n- **BATTLE SISTERS SQUAD**\n- **CELESTIAN INSIDIANTS**\n- **CELESTIAN SACRESANTS**\n- **CRUSADERS**\n- **DOMINION SQUAD**\n- **RETRIBUTOR SQUAD**\n- **SISTERS NOVITIATE SQUAD**"
+  },
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 1,
+            "pts": 105
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 1,
+        "pts": 105
+      }
+    ]
+  },
+  "fluff": "Junith Eruita sweeps to war wreathed in holy fire, hovering above the battlefield within the pulpit of Saint Holine’s Basilica. Her presence and voice inspire all around her, filling them with faith, while her heavy flamers douse her foes in purging fire."
+}

@@ -1,0 +1,156 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Player Name: axL
+List Name: Purging Flame
+Factions Used: Adepta Sororitas
+Army Points: 1490
+Army Enhancements (list on which model): Fire and Fury (on Palatine), Iron Surplice of Saint Istalela (on Canoness)
+Disposition: Priority Assets
+Detachment(s): Bringers of Flame
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ATTACHED UNITS:
+Morvenn Vahl + Paragon Warsuits (445 pts)
+  Morvenn Vahl (245 pts)
+    • Fidelis
+    • Lance of Illumination
+    • Paragon missile launcher
+    • Warlord
+  Paragon Warsuits (200 pts)
+    • Paragon Superior
+      • Bolt pistol
+      • Multi-melta
+      • Paragon storm bolters
+      • Paragon war blade
+    • 2x Paragon Warsuit
+      • 2x Bolt pistol
+      • 2x Multi-melta
+      • 2x Paragon storm bolters
+      • 2x Paragon war blade
+
+Palatine + Dialogus + Dominion Squad (210 pts)
+  Palatine (80 pts)
+    • Palatine blade
+    • Plasma pistol
+    • Enhancement: Fire and Fury
+  Dialogus (30 pts)
+    • Bolt pistol
+    • Dialogus staff
+  Dominion Squad (100 pts)
+    • 4x Dominion
+      • 4x Bolt pistol
+      • 4x Boltgun
+      • 4x Close combat weapon
+    • Dominion w/ Simulacrum Imperialis
+      • Bolt pistol
+      • Boltgun
+      • Close combat weapon
+      • Simulacrum Imperialis
+    • 4x Dominion w/ Special Weapon
+      • 4x Bolt pistol
+      • 4x Close combat weapon
+      • 4x Ministorum flamer
+    • Dominion Superior
+      • Bolt pistol
+      • Close combat weapon
+      • Plasma pistol
+      • Power weapon
+
+Canoness + Retributor Squad (175 pts)
+  Canoness (70 pts)
+    • Plasma pistol
+    • Power weapon
+    • Rod of Office
+    • Enhancement: Iron Surplice of Saint Istalela
+  Retributor Squad (105 pts)
+    • 4x Retributor
+      • 4x Bolt pistol
+      • 4x Close combat weapon
+      • 4x Ministorum heavy flamer
+    • Retributor Superior
+      • Bolt pistol
+      • Close combat weapon
+      • Plasma pistol
+      • Power weapon
+
+
+CHARACTERS:
+Intranzia Fraye (155 pts)
+  • 2x Heavy bolter
+  • Mace of Saint Praxedes
+  • Melta missile array
+  • 2x Ministorum heavy flamer
+  • Throne of Blame
+
+
+BATTLELINE:
+Battle Sisters Squad (100 pts)
+  • 6x Battle Sister
+    • 6x Bolt pistol
+    • 6x Boltgun
+    • 6x Close combat weapon
+  • Battle Sister w/ Simulacrum Imperialis
+    • Bolt pistol
+    • Boltgun
+    • Close combat weapon
+    • Simulacrum Imperialis
+  • Battle Sister w/ Special Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Ministorum flamer
+  • Battle Sister w/ Special or Heavy Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Ministorum heavy flamer
+  • Sister Superior
+    • Bolt pistol
+    • Close combat weapon
+    • Plasma pistol
+    • Power weapon
+
+
+DEDICATED TRANSPORTS:
+Sororitas Rhino (75 pts)
+  • Armoured tracks
+  • Hunter-killer missile
+  • Storm bolter
+
+Immolator (110 pts)
+  • Armoured tracks
+  • Heavy bolter
+  • Hunter-killer missile
+  • Immolation flamers
+
+
+OTHER DATASHEETS:
+Seraphim Squad (75 pts)
+  • 2x Seraphim
+    • 4x Bolt pistol
+    • 2x Close combat weapon
+  • 2x Seraphim with Special Weapons
+    • 4x Ministorum hand flamer
+    • 2x Close combat weapon
+  • Seraphim Superior
+    • Plasma pistol
+    • Power weapon
+
+Seraphim Squad (75 pts)
+  • 2x Seraphim
+    • 4x Bolt pistol
+    • 2x Close combat weapon
+  • 2x Seraphim with Special Weapons
+    • 4x Ministorum hand flamer
+    • 2x Close combat weapon
+  • Seraphim Superior
+    • Plasma pistol
+    • Power weapon
+
+Mortifiers (70 pts)
+  • Mortifier
+    • 2x Mortifier flamer
+    • Twin penitent buzz-blades
+    • Anchorite sarcophagus
+
+
+NOTES:
+  • Embarked at start: Immolator: Canoness + Retributor Squad (6 models)
+  • Embarked at start: Sororitas Rhino: Palatine + Dialogus + Dominion Squad (12 models)

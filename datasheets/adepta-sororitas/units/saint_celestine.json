@@ -1,0 +1,177 @@
+{
+  "name": "Saint Celestine",
+  "file": "saint_celestine.json",
+  "keywords": [
+    "Infantry",
+    "Jump Pack",
+    "Fly",
+    "Grenades",
+    "Imperium",
+    "Character",
+    "Epic Hero",
+    "Saint Celestine"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "model_keywords": [
+    {
+      "model": "Celestine",
+      "keywords": [
+        "Character",
+        "Epic Hero",
+        "Saint Celestine"
+      ]
+    }
+  ],
+  "base_size": "Saint Celestine: 40mm\nGeminae Superia: 32mm",
+  "profiles": [
+    {
+      "name": "Celestine",
+      "M": "12\"",
+      "T": "3",
+      "SV": "2+",
+      "W": "5",
+      "LD": "6+",
+      "OC": "1"
+    },
+    {
+      "name": "Geminae Superia",
+      "M": "12\"",
+      "T": "3",
+      "SV": "2+",
+      "W": "2",
+      "LD": "7+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "4+",
+  "ranged_weapons": [
+    {
+      "name": "Bolt pistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "The Ardent Blade",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "6",
+          "AP": "-2",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "The Ardent Blade",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "5",
+          "WS": "2+",
+          "S": "6",
+          "AP": "-3",
+          "D": "2",
+          "keywords": [
+            "Devastating Wounds"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Power weapon",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "3+",
+          "S": "4",
+          "AP": "-2",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Deep Strike",
+      "Leader"
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Healing Tears",
+        "text": "While this unit contains a Celestine model, in your Command phase, you can return 1 destroyed Geminae Superia model to this unit."
+      },
+      {
+        "name": "Lifewards",
+        "text": "While this unit contains one or more Geminae Superia models, Celestine has the Feel No Pain 4+ ability."
+      },
+      {
+        "name": "Miraculous Intervention",
+        "text": "The first time this unit’s Celestine model is destroyed, roll one D6 at the end of the phase. On a 2+, set that Celestine model back up on the battlefield, as close as possible to where it was destroyed and not within Engagement Range of any enemy units, with its full wounds remaining."
+      }
+    ]
+  },
+  "composition": [
+    "1 Celestine – EPIC HERO",
+    "2 Geminae Superia"
+  ],
+  "loadout": "Saint Celestine is equipped with: the Ardent Blade.\nEach Geminae Superia is equipped with: bolt pistol; power weapon.",
+  "wargear_options": [],
+  "wargear_options_text": [
+    "None"
+  ],
+  "attachment": {
+    "role": "leader",
+    "can_attach_to": [
+      "Seraphim Squad",
+      "Zephyrim Squad"
+    ],
+    "datasheet_text": "This model can be attached to the following units:\n- **SERAPHIM SQUAD**\n- **ZEPHYRIM SQUAD**"
+  },
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 3,
+            "pts": 125,
+            "change": "-10"
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 3,
+        "pts": 125
+      }
+    ]
+  },
+  "fluff": "Saint Celestine is a living embodiment of the Emperor’s might, and she radiates holy light. Beneath her, the faithful are filled with courage while heretics experience overwhelming terror. Flanked by her chosen Geminae champions, her gestures can heal the sick or strike like the Emperor’s judgement to smite the foe with divine strength."
+}

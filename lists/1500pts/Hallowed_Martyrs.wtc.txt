@@ -1,0 +1,136 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Player Name: axL
+List Name: Index
+Factions Used: Adepta Sororitas
+Army Points: 1555
+Army Enhancements (list on which model): Saintly Example (on Hospitaller), Through Suffering, Strength (on Ministorum Priest)
+Disposition: Priority Assets
+Detachment(s): Hallowed Martyrs
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ATTACHED UNITS:
+Hospitaller + Celestian Sacresants (225 pts)
+  Hospitaller (75 pts)
+    • Bolt pistol
+    • Chirugeon's tools
+    • Enhancement: Saintly Example
+  Celestian Sacresants (150 pts)
+    • 9x Celestian Sacresant (Anointed Halberd)
+      • 9x Anointed Halberd
+      • 9x Bolt pistol
+    • Sacresant Superior
+      • Anointed Halberd
+      • Plasma pistol
+
+Ministorum Priest + Dominion Squad (175 pts)
+  Ministorum Priest (75 pts)
+    • Zealot's vindictor
+    • Enhancement: Through Suffering, Strength
+  Dominion Squad (100 pts)
+    • 4x Dominion
+      • 4x Bolt pistol
+      • 4x Boltgun
+      • 4x Close combat weapon
+    • Dominion Superior
+      • Bolt pistol
+      • Close combat weapon
+      • Ministorum hand flamer
+      • Power weapon
+    • Dominion w/ Simulacrum Imperialis
+      • Bolt pistol
+      • Boltgun
+      • Close combat weapon
+      • Simulacrum Imperialis
+    • 4x Dominion w/ Special Weapon
+      • 4x Bolt pistol
+      • 4x Close combat weapon
+      • 4x Ministorum Flamer
+
+Morvenn Vahl + Paragon Warsuits (445 pts)
+  Morvenn Vahl (245 pts)
+    • Fidelis
+    • Lance of Illumination
+    • Paragon missile launcher
+    • Warlord
+  Paragon Warsuits (200 pts)
+    • Paragon Superior
+      • Bolt pistol
+      • Multi-melta
+      • Paragon Grenade Launchers
+      • Paragon War Blade
+    • 2x Paragon Warsuit
+      • 2x Bolt pistol
+      • 2x Multi-melta
+      • 2x Paragon Grenade Launchers
+      • 2x Paragon War Blade
+
+Saint Celestine + Zephyrim Squad (200 pts)
+  Saint Celestine (125 pts)
+    • 2x Geminae Superia
+      • 2x Bolt Pistol
+      • 2x Power Weapon
+    • Saint Celestine
+      • The Ardent Blade
+  Zephyrim Squad (75 pts)
+    • 4x Zephyrim
+      • 4x Bolt pistol
+      • 4x Power Weapon
+    • Zephyrim Superior
+      • Plasma pistol
+      • Power Weapon
+      • Sacred Banner
+
+
+BATTLELINE:
+Battle Sisters Squad (100 pts)
+  • 6x Battle Sister
+    • 6x Bolt pistol
+    • 6x Boltgun
+    • 6x Close combat weapon
+  • Battle Sister w/ Simulacrum Imperialis
+    • Bolt pistol
+    • Boltgun
+    • Close combat weapon
+    • Simulacrum Imperialis
+  • Battle Sister w/ Special Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Meltagun
+  • Battle Sister w/ Special or Heavy Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Multi-melta
+  • Sister Superior
+    • Bolt pistol
+    • Close combat weapon
+    • Plasma pistol
+    • Power weapon
+
+
+DEDICATED TRANSPORTS:
+Immolator (110 pts)
+  • Armoured tracks
+  • Heavy Bolter
+  • Hunter-Killer Missile
+  • Immolation Flamers
+
+
+OTHER DATASHEETS:
+Castigator (175 pts)
+  • Armoured tracks
+  • Castigator battle cannon
+  • 3x Heavy bolter
+  • Hunter-Killer Missile
+  • Storm bolter
+
+Retributor Squad (125 pts)
+  • 4x Retributor
+    • 4x Bolt pistol
+    • 4x Close combat weapon
+    • 4x Multi-melta
+  • Retributor Superior
+    • Bolt pistol
+    • Close combat weapon
+    • Plasma pistol
+    • Power weapon
+

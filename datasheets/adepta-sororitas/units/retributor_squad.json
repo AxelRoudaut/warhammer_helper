@@ -1,0 +1,380 @@
+{
+  "name": "Retributor Squad",
+  "file": "retributor_squad.json",
+  "keywords": [
+    "Infantry",
+    "Grenades",
+    "Imperium",
+    "Retributor Squad"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "32mm",
+  "profiles": [
+    {
+      "name": "Retributor",
+      "M": "6\"",
+      "T": "3",
+      "SV": "3+",
+      "W": "1",
+      "LD": "7+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "6+",
+  "ranged_weapons": [
+    {
+      "name": "Bolt pistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Plasma pistol",
+      "profiles": [
+        {
+          "profile": "Standard",
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "7",
+          "AP": "-2",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "profile": "Supercharge",
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "8",
+          "AP": "-3",
+          "D": "2",
+          "keywords": [
+            "Pistol",
+            "Hazardous"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Heavy bolter",
+      "profiles": [
+        {
+          "range": "36\"",
+          "A": "3",
+          "BS": "4+",
+          "S": "5",
+          "AP": "-1",
+          "D": "2",
+          "keywords": [
+            "Sustained Hits 1",
+            "Heavy"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Multi-melta",
+      "profiles": [
+        {
+          "range": "18\"",
+          "A": "2",
+          "BS": "4+",
+          "S": "9",
+          "AP": "-4",
+          "D": "D6",
+          "keywords": [
+            "Melta 2",
+            "Heavy"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inferno pistol",
+      "profiles": [
+        {
+          "range": "6\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "8",
+          "AP": "-4",
+          "D": "D3",
+          "keywords": [
+            "Pistol",
+            "Melta 2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ministorum heavy flamer",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "6",
+          "AP": "-1",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Combi-weapon",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "1",
+          "BS": "4+",
+          "S": "5",
+          "AP": "-1",
+          "D": "1",
+          "keywords": [
+            "Rapid Fire 1",
+            "Devastating Wounds",
+            "Anti-infantry 4+"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Condemnor boltgun",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Rapid Fire 1",
+            "Precision",
+            "Devastating Wounds",
+            "Anti-psyker 2+"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ministorum hand flamer",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Pistol",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Boltgun",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Rapid Fire 1"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Power weapon",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "2",
+          "WS": "4+",
+          "S": "4",
+          "AP": "-2",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "Chainsword",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "4+",
+          "S": "3",
+          "AP": "0",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "Close combat weapon",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "1",
+          "WS": "4+",
+          "S": "3",
+          "AP": "0",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Cherubs",
+        "text": "Twice per battle, after this unit has performed an Act of Faith, you gain 1 Miracle dice.\n\n***Designer’s Note:** Place two Cherub tokens next to the unit, removing one each time this ability has been used.*"
+      },
+      {
+        "name": "Storm of Retribution",
+        "text": "Each time a model in this unit makes a ranged attack, that model can re‑roll a Hit roll of 1 and re‑roll a Wound roll of 1. If such an attack targets an enemy unit that has destroyed one or more ADEPTA SORORITAS units from your army during the battle, add 1 to the Hit roll and add 1 to the Wound roll as well."
+      }
+    ]
+  },
+  "composition": [
+    "1 Retributor Superior",
+    "4 Retributors"
+  ],
+  "loadout": "The Retributor Superior is equipped with: bolt pistol; boltgun; close combat weapon.\nEach Retributor is equipped with: bolt pistol; heavy bolter; close combat weapon.",
+  "wargear_options": [
+    {
+      "instruction": "The Retributor Superior’s boltgun can be replaced with one of the following:",
+      "options": [
+        {
+          "name": "Bolt pistol",
+          "pts": 0
+        },
+        {
+          "name": "Combi-weapon",
+          "pts": 0
+        },
+        {
+          "name": "Condemnor boltgun",
+          "pts": 0
+        },
+        {
+          "name": "Inferno pistol",
+          "pts": 0
+        },
+        {
+          "name": "Ministorum hand flamer",
+          "pts": 0
+        },
+        {
+          "name": "Plasma pistol",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "The Retributor Superior can be equipped with one of the following:",
+      "options": [
+        {
+          "name": "Chainsword",
+          "pts": 0
+        },
+        {
+          "name": "Power weapon",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "Each Retributor’s heavy bolter can be replaced with one of the following:",
+      "options": [
+        {
+          "name": "Ministorum heavy flamer",
+          "pts": 0
+        },
+        {
+          "name": "Multi-melta",
+          "pts": 5
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "Each Retributor’s heavy bolter can be replaced with one of the following: ◦ 1 Ministorum heavy flamer ◦ 1 multi-melta",
+    "The Retributor Superior can be equipped with one of the following: ◦ 1 chainsword ◦ 1 power weapon",
+    "The Retributor Superior’s boltgun can be replaced with one of the following: ◦ 1 bolt pistol ◦ 1 combi-weapon ◦ 1 condemnor boltgun ◦ 1 inferno pistol ◦ 1 Ministorum hand flamer ◦ 1 plasma pistol"
+  ],
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "1st to 2nd",
+        "options": [
+          {
+            "models": 5,
+            "pts": 105
+          }
+        ]
+      },
+      {
+        "applies_to": "3rd+",
+        "options": [
+          {
+            "models": 5,
+            "pts": 115
+          }
+        ]
+      }
+    ],
+    "wargear_costs": [
+      {
+        "item": "Multi-melta",
+        "per": "model",
+        "pts": 5
+      }
+    ],
+    "community_base": [
+      {
+        "models": 5,
+        "pts": 105
+      }
+    ],
+    "community_escalation": {
+      "extra_pts": 10,
+      "after_n_units": 2
+    }
+  },
+  "fluff": "Retributors are highly experienced warriors and amongst the finest sharpshooters in their Order. Only the most level-headed Battle Sisters join their ranks. Providing long-range fire support is a task that requires excellent target prioritisation skills, as well as the ability to optimise firing solutions and identify enemy weak points."
+}

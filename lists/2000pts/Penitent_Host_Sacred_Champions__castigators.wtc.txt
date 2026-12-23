@@ -1,0 +1,137 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Player Name: axL
+List Name: Penitent Crusade (Castigators)
+Factions Used: Adepta Sororitas
+Army Points: 1995
+Army Enhancements (list on which model): Refrain of Enduring Faith (on Ministorum Priest), Verse of Holy Piety (on Ministorum Priest), Catechism of Divine Penitence (on Palatine), Writ of Compunction (Upgrade) (on Celestian Sacresants)
+Disposition: Purge the Foe
+Detachment(s): Penitent Host, Sacred Champions
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ATTACHED UNITS:
+Ministorum Priest + Arco-flagellants (205 pts)
+  Ministorum Priest (65 pts)
+    • Zealot's vindictor
+    • Enhancement: Refrain of Enduring Faith
+  Arco-flagellants (140 pts)
+    • 10x Arco-flagellant
+      • 10x Arco-flails
+
+Ministorum Priest + Arco-flagellants (205 pts)
+  Ministorum Priest (65 pts)
+    • Zealot's vindictor
+    • Enhancement: Verse of Holy Piety
+  Arco-flagellants (140 pts)
+    • 10x Arco-flagellant
+      • 10x Arco-flails
+
+Palatine + Repentia Squad (215 pts)
+  Palatine (65 pts)
+    • Palatine blade
+    • Plasma pistol
+    • Enhancement: Catechism of Divine Penitence
+  Repentia Squad (150 pts)
+    • Repentia Superior
+      • Bolt pistol
+      • Neural whips
+    • 9x Sister Repentia
+      • 9x Penitent eviscerator
+
+Canoness + Hospitaller + Celestian Sacresants (295 pts)
+  Canoness (60 pts)
+    • Blessed blade
+    • Condemnor boltgun
+    • Warlord
+  Hospitaller (65 pts)
+    • Bolt pistol
+    • Chirurgeon's tools
+  Celestian Sacresants (170 pts)
+    • 9x Celestian Sacresant
+      • 9x Anointed halberd
+      • 9x Bolt pistol
+    • Sacresant Superior
+      • Hallowed mace
+      • Inferno pistol
+    • Enhancement: Writ of Compunction (Upgrade)
+
+
+CHARACTERS:
+Intranzia Fraye (155 pts)
+  • 2x Heavy bolter
+  • Mace of Saint Praxedes
+  • Melta missile array
+  • 2x Ministorum heavy flamer
+  • Throne of Blame
+
+
+BATTLELINE:
+Battle Sisters Squad (100 pts)
+  • 6x Battle Sister
+    • 6x Bolt pistol
+    • 6x Boltgun
+    • 6x Close combat weapon
+  • Battle Sister w/ Simulacrum Imperialis
+    • Bolt pistol
+    • Boltgun
+    • Close combat weapon
+    • Simulacrum Imperialis
+  • Battle Sister w/ Special Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Meltagun
+  • Battle Sister w/ Special or Heavy Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Multi-melta
+  • Sister Superior
+    • Bolt pistol
+    • Close combat weapon
+    • Plasma pistol
+    • Power weapon
+
+
+DEDICATED TRANSPORTS:
+Immolator (110 pts)
+  • Armoured tracks
+  • Heavy bolter
+  • Hunter-killer missile
+  • Immolation flamers
+
+
+OTHER DATASHEETS:
+Repentia Squad (150 pts)
+  • Repentia Superior
+    • Bolt pistol
+    • Neural whips
+  • 9x Sister Repentia
+    • 9x Penitent eviscerator
+
+Penitent Engines (140 pts)
+  • 2x Penitent Engine
+    • 2x Penitent flamers
+    • 2x Twin penitent buzz-blades
+
+Mortifiers (70 pts)
+  • Mortifier
+    • 2x Heavy bolter
+    • Twin penitent buzz-blades
+    • Anchorite sarcophagus
+
+Castigator (175 pts)
+  • Armoured tracks
+  • Castigator battle cannon
+  • 3x Heavy bolter
+  • Hunter-killer missile
+  • Storm bolter
+
+Castigator (175 pts)
+  • Armoured tracks
+  • Castigator autocannons
+  • 3x Heavy bolter
+  • Hunter-killer missile
+  • Storm bolter
+
+
+NOTES:
+  • Embarked at start: Immolator: half of the Battle Sisters Squad (split by the Immolator ability)
+  • Proxy: Castigator (proxied by Sororitas Rhino)

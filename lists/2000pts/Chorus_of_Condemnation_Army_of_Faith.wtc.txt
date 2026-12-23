@@ -1,0 +1,168 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Player Name: axL
+List Name: Celestine's Choir
+Factions Used: Adepta Sororitas
+Army Points: 1975
+Army Enhancements (list on which model): Clarion of Urgency (on Canoness with Jump Pack), Litanies of Faith (on Canoness), Blade of Saint Ellynor (on Palatine), Symphonic Payload (Upgrade) (on Exorcist)
+Disposition: Take and Hold
+Detachment(s): Chorus of Condemnation, Army of Faith
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ATTACHED UNITS:
+Saint Celestine + Zephyrim Squad (200 pts)
+  Saint Celestine (125 pts)
+    • Saint Celestine
+      • The Ardent Blade
+    • 2x Geminae Superia
+      • 2x Bolt pistol
+      • 2x Power weapon
+  Zephyrim Squad (75 pts)
+    • 4x Zephyrim
+      • 4x Bolt pistol
+      • 4x Power weapon
+    • Zephyrim Superior
+      • Plasma pistol
+      • Power weapon
+      • Sacred Banner
+
+Morvenn Vahl + Paragon Warsuits (445 pts)
+  Morvenn Vahl (245 pts)
+    • Fidelis
+    • Lance of Illumination
+    • Paragon missile launcher
+    • Warlord
+  Paragon Warsuits (200 pts)
+    • Paragon Superior
+      • Bolt pistol
+      • Multi-melta
+      • Paragon storm bolters
+      • Paragon war blade
+    • 2x Paragon Warsuit
+      • 2x Bolt pistol
+      • 2x Multi-melta
+      • 2x Paragon storm bolters
+      • 2x Paragon war blade
+
+Canoness with Jump Pack + Seraphim Squad (165 pts)
+  Canoness with Jump Pack (90 pts)
+    • Blessed halberd
+    • Enhancement: Clarion of Urgency
+  Seraphim Squad (75 pts)
+    • 2x Seraphim
+      • 4x Bolt pistol
+      • 2x Close combat weapon
+    • 2x Seraphim with Special Weapons
+      • 4x Ministorum hand flamer
+      • 2x Close combat weapon
+    • Seraphim Superior
+      • Plasma pistol
+      • Power weapon
+
+Canoness + Imagifier + Celestian Sacresants (265 pts)
+  Canoness (70 pts)
+    • Plasma pistol
+    • Power weapon
+    • Rod of Office
+    • Enhancement: Litanies of Faith
+  Imagifier (45 pts)
+    • Bolt pistol
+    • Boltgun
+    • Close combat weapon
+  Celestian Sacresants (150 pts)
+    • 9x Celestian Sacresant
+      • 9x Anointed halberd
+      • 9x Bolt pistol
+    • Sacresant Superior
+      • Hallowed mace
+      • Inferno pistol
+
+Palatine + Hospitaller + Dominion Squad (250 pts)
+  Palatine (65 pts)
+    • Palatine blade
+    • Plasma pistol
+    • Enhancement: Blade of Saint Ellynor
+  Hospitaller (65 pts)
+    • Bolt pistol
+    • Chirurgeon's tools
+  Dominion Squad (120 pts)
+    • 4x Dominion
+      • 4x Bolt pistol
+      • 4x Boltgun
+      • 4x Close combat weapon
+    • Dominion w/ Simulacrum Imperialis
+      • Bolt pistol
+      • Boltgun
+      • Close combat weapon
+      • Simulacrum Imperialis
+    • 4x Dominion w/ Special Weapon
+      • 4x Bolt pistol
+      • 4x Close combat weapon
+      • 4x Meltagun
+    • Dominion Superior
+      • Bolt pistol
+      • Close combat weapon
+      • Plasma pistol
+      • Power weapon
+
+
+BATTLELINE:
+Battle Sisters Squad (100 pts)
+  • 6x Battle Sister
+    • 6x Bolt pistol
+    • 6x Boltgun
+    • 6x Close combat weapon
+  • Battle Sister w/ Simulacrum Imperialis
+    • Bolt pistol
+    • Boltgun
+    • Close combat weapon
+    • Simulacrum Imperialis
+  • Battle Sister w/ Special Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Meltagun
+  • Battle Sister w/ Special or Heavy Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Multi-melta
+  • Sister Superior
+    • Bolt pistol
+    • Close combat weapon
+    • Plasma pistol
+    • Power weapon
+
+
+DEDICATED TRANSPORTS:
+Immolator (110 pts)
+  • Armoured tracks
+  • Heavy bolter
+  • Hunter-killer missile
+  • Immolation flamers
+
+
+OTHER DATASHEETS:
+Exorcist (195 pts)
+  • Armoured tracks
+  • Exorcist missile launcher
+  • Heavy bolter
+  • Hunter-killer missile
+  • Enhancement: Symphonic Payload (Upgrade)
+
+Castigator (175 pts)
+  • Armoured tracks
+  • Castigator battle cannon
+  • 3x Heavy bolter
+  • Hunter-killer missile
+  • Storm bolter
+
+Mortifiers (70 pts)
+  • Mortifier
+    • 2x Heavy bolter
+    • Twin penitent buzz-blades
+    • Anchorite sarcophagus
+
+
+NOTES:
+  • Embarked at start: Immolator: half of the Battle Sisters Squad (split by the Immolator ability)
+  • Proxy: Zephyrim Squad (proxied by Seraphim Squad)
+  • Proxy: Canoness with Jump Pack (proxied by proxy model)
+  • Proxy: Exorcist (proxied by Sororitas Rhino)

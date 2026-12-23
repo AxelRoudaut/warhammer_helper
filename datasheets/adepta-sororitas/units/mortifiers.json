@@ -1,0 +1,231 @@
+{
+  "name": "Mortifiers",
+  "file": "mortifiers.json",
+  "keywords": [
+    "Vehicle",
+    "Walker",
+    "Imperium",
+    "Penitent",
+    "Mortifiers"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "50mm",
+  "profiles": [
+    {
+      "name": "Mortifiers",
+      "M": "8\"",
+      "T": "6",
+      "SV": "4+",
+      "W": "5",
+      "LD": "7+",
+      "OC": "2"
+    }
+  ],
+  "invulnerable_save": "6+",
+  "ranged_weapons": [
+    {
+      "name": "Heavy bolter",
+      "profiles": [
+        {
+          "range": "36\"",
+          "A": "3",
+          "BS": "3+",
+          "S": "5",
+          "AP": "-1",
+          "D": "2",
+          "keywords": [
+            "Sustained Hits 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Mortifier flamer",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "5",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Twin-linked",
+            "Torrent",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Twin penitent flails",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "8",
+          "WS": "3+",
+          "S": "5",
+          "AP": "-1",
+          "D": "1",
+          "keywords": [
+            "Twin-linked",
+            "Sustained Hits 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Penitent flail",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "8",
+          "WS": "3+",
+          "S": "5",
+          "AP": "-1",
+          "D": "1",
+          "keywords": [
+            "Sustained Hits 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Twin penitent buzz-blades",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "3+",
+          "S": "10",
+          "AP": "-3",
+          "D": "2",
+          "keywords": [
+            "Twin-linked",
+            "Sustained Hits 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Penitent buzz-blade",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "3+",
+          "S": "10",
+          "AP": "-3",
+          "D": "2",
+          "keywords": [
+            "Sustained Hits 1"
+          ]
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Deadly Demise 1",
+      "Feel No Pain 5+"
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Anguish of the Unredeemed",
+        "text": "Each time a model in this unit is destroyed by a melee attack, if that model has not fought this phase, roll one D6. On a 2+, do not remove it from play; that destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
+      }
+    ],
+    "wargear": [
+      {
+        "name": "Anchorite Sarcophagus",
+        "text": "The bearer has a Move characteristic of 7\" and a Save characteristic of 3+."
+      }
+    ]
+  },
+  "composition": [
+    "1-2 Mortifiers"
+  ],
+  "loadout": "Every model is equipped with: 2 heavy bolters; twin penitent buzz-blades.",
+  "wargear_options": [
+    {
+      "instruction": "1 model can be equipped with 1 anchorite sarcophagus.",
+      "options": [
+        {
+          "name": "Anchorite Sarcophagus",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "Any number of models can each have their 2 heavy bolters replaced with one of the following: \n◦ 1 heavy bolter and 1 Mortifier flamer \n◦ 2 Mortifier flamers",
+      "options": [
+        {
+          "name": "Heavy bolter",
+          "pts": 0
+        },
+        {
+          "name": "Mortifier flamer",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "Any number of models can each have their twin penitent buzz-blades replaced with one of the following:\n◦ 1 twin penitent flails\n◦ 1 penitent buzz-blade and 1 penitent flail",
+      "options": [
+        {
+          "name": "Twin penitent flails",
+          "pts": 0
+        },
+        {
+          "name": "Penitent buzz-blade",
+          "pts": 0
+        },
+        {
+          "name": "Penitent flail",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "Any number of models can each have their twin penitent buzz-blades replaced with one of the following: ◦ 1 twin penitent flails ◦ 1 penitent buzz-blade and 1 penitent flail",
+    "Any number of models can each have their 2 heavy bolters replaced with one of the following: ◦ 1 heavy bolter and 1 Mortifier flamer ◦ 2 Mortifier flamers",
+    "1 model can be equipped with 1 anchorite sarcophagus."
+  ],
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 1,
+            "pts": 70
+          },
+          {
+            "models": 2,
+            "pts": 140,
+            "change": "+10"
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 1,
+        "pts": 70
+      },
+      {
+        "models": 2,
+        "pts": 140
+      }
+    ]
+  },
+  "fluff": "The pilot of a Mortifier is a Sister Repentia who has fled from battle. Bolted within the Mortifier’s armoured shell, they cannot move, speak or hear. Suffering endless shame and agony, they are driven by madness and pain to carve a path of mutilation and destruction through the foe."
+}

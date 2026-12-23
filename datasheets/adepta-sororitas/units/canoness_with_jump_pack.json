@@ -1,0 +1,169 @@
+{
+  "name": "Canoness with Jump Pack",
+  "file": "canoness_with_jump_pack.json",
+  "keywords": [
+    "Infantry",
+    "Character",
+    "Jump Pack",
+    "Fly",
+    "Grenades",
+    "Imperium",
+    "Canoness"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "32mm",
+  "profiles": [
+    {
+      "name": "Canoness with Jump Pack",
+      "M": "12\"",
+      "T": "3",
+      "SV": "3+",
+      "W": "3",
+      "LD": "7+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "4+",
+  "ranged_weapons": [
+    {
+      "name": "Ministorum hand flamer",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Pistol",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Holy eviscerator",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "2+",
+          "S": "6",
+          "AP": "-2",
+          "D": "2",
+          "keywords": [
+            "Sustained Hits 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Blessed halberd",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "5",
+          "WS": "2+",
+          "S": "5",
+          "AP": "-2",
+          "D": "2",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "Power weapon",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "2+",
+          "S": "4",
+          "AP": "-2",
+          "D": "2",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Deep Strike",
+      "Leader"
+    ],
+    "faction": [
+      "Acts of Faith",
+      "Strategic Commander"
+    ],
+    "unit": [
+      {
+        "name": "Tactical Leader (Once per battle round, per army)",
+        "text": "When you target this unit with a **core stratagem**, that use is -1 CP."
+      },
+      {
+        "name": "Divine Deliverance",
+        "text": "Once per battle, at the start of the Fight phase, this model can use this ability. If it does, until the end of the phase, add 3 to the Attacks characteristic of melee weapons equipped by this model and those weapons have the **[DEVASTATING WOUNDS]** ability."
+      }
+    ]
+  },
+  "composition": [
+    "1 Canoness with Jump Pack"
+  ],
+  "loadout": "This model is equipped with: blessed halberd.",
+  "wargear_options": [
+    {
+      "instruction": "This model’s blessed halberd can be replaced with one of the following:\n• 1 holy eviscerator\n• 1 Ministorum hand flamer and 1 power weapon",
+      "options": [
+        {
+          "name": "Holy eviscerator",
+          "pts": 0
+        },
+        {
+          "name": "Ministorum hand flamer",
+          "pts": 0
+        },
+        {
+          "name": "Power weapon",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "This model’s blessed halberd can be replaced with one of the following: ◦ 1 holy eviscerator ◦ 1 Ministorum hand flamer and 1 power weapon"
+  ],
+  "attachment": {
+    "role": "leader",
+    "can_attach_to": [
+      "Seraphim Squad",
+      "Zephyrim Squad"
+    ],
+    "datasheet_text": "This model can be attached to the following units:\n- **SERAPHIM SQUAD**\n- **ZEPHYRIM SQUAD**"
+  },
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 1,
+            "pts": 75
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 1,
+        "pts": 75
+      }
+    ]
+  },
+  "fluff": "Many Canonesses go to battle equipped with jump packs, using them to descend from the heavens and mete out the Emperor’s justice. They are the greatest and most experienced warriors of their Orders, combining strategic expertise with martial prowess. They lead flights of airborne warriors into the raging heart of the battle."
+}

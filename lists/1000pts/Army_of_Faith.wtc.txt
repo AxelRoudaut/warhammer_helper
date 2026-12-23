@@ -1,0 +1,108 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Player Name: axL
+List Name: Faithful Few
+Factions Used: Adepta Sororitas
+Army Points: 980
+Army Enhancements (list on which model): Litanies of Faith (on Canoness), Blade of Saint Ellynor (on Palatine)
+Disposition: Take and Hold
+Detachment(s): Army of Faith
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ATTACHED UNITS:
+Canoness + Hospitaller + Celestian Sacresants (285 pts)
+  Canoness (70 pts)
+    • Plasma pistol
+    • Power weapon
+    • Rod of Office
+    • Warlord
+    • Enhancement: Litanies of Faith
+  Hospitaller (65 pts)
+    • Bolt pistol
+    • Chirurgeon's tools
+  Celestian Sacresants (150 pts)
+    • 9x Celestian Sacresant
+      • 9x Anointed halberd
+      • 9x Bolt pistol
+    • Sacresant Superior
+      • Hallowed mace
+      • Inferno pistol
+
+Palatine + Imagifier + Battle Sisters Squad (210 pts)
+  Palatine (65 pts)
+    • Palatine blade
+    • Plasma pistol
+    • Enhancement: Blade of Saint Ellynor
+  Imagifier (45 pts)
+    • Bolt pistol
+    • Boltgun
+    • Close combat weapon
+  Battle Sisters Squad (100 pts)
+    • 6x Battle Sister
+      • 6x Bolt pistol
+      • 6x Boltgun
+      • 6x Close combat weapon
+    • Battle Sister w/ Simulacrum Imperialis
+      • Bolt pistol
+      • Boltgun
+      • Close combat weapon
+      • Simulacrum Imperialis
+    • Battle Sister w/ Special Weapon
+      • Bolt pistol
+      • Close combat weapon
+      • Meltagun
+    • Battle Sister w/ Special or Heavy Weapon
+      • Bolt pistol
+      • Close combat weapon
+      • Multi-melta
+    • Sister Superior
+      • Bolt pistol
+      • Close combat weapon
+      • Plasma pistol
+      • Power weapon
+
+Saint Celestine + Seraphim Squad (200 pts)
+  Saint Celestine (125 pts)
+    • Saint Celestine
+      • The Ardent Blade
+    • 2x Geminae Superia
+      • 2x Bolt pistol
+      • 2x Power weapon
+  Seraphim Squad (75 pts)
+    • 2x Seraphim
+      • 4x Bolt pistol
+      • 2x Close combat weapon
+    • 2x Seraphim with Special Weapons
+      • 4x Ministorum hand flamer
+      • 2x Close combat weapon
+    • Seraphim Superior
+      • Plasma pistol
+      • Power weapon
+
+
+DEDICATED TRANSPORTS:
+Immolator (110 pts)
+  • Armoured tracks
+  • Heavy bolter
+  • Hunter-killer missile
+  • Immolation flamers
+
+
+OTHER DATASHEETS:
+Retributor Squad (125 pts)
+  • 4x Retributor
+    • 4x Bolt pistol
+    • 4x Close combat weapon
+    • 4x Multi-melta
+  • Retributor Superior
+    • Bolt pistol
+    • Close combat weapon
+    • Plasma pistol
+    • Power weapon
+
+Arco-flagellants (50 pts)
+  • 3x Arco-flagellant
+    • 3x Arco-flails
+
+
+NOTES:
+  • Embarked at start: Immolator: Retributor Squad (5 models)

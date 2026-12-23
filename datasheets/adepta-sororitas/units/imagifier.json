@@ -1,0 +1,135 @@
+{
+  "name": "Imagifier",
+  "file": "imagifier.json",
+  "keywords": [
+    "Infantry",
+    "Grenades",
+    "Character",
+    "Imperium",
+    "Imagifier"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "32mm",
+  "profiles": [
+    {
+      "name": "Imagifier",
+      "M": "6\"",
+      "T": "3",
+      "SV": "3+",
+      "W": "3",
+      "LD": "6+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "4+",
+  "ranged_weapons": [
+    {
+      "name": "Bolt pistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Boltgun",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Rapid Fire 1"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Close combat weapon",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "4+",
+          "S": "3",
+          "AP": "0",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Support"
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Litany of Deeds",
+        "text": "Each time you gain a Miracle dice as the result of an **ADEPTA SORORITAS** unit or model from your army being destroyed, if that unit or model was destroyed within 12\" of this model, you can re-roll the result of that Miracle dice before adding it to your Miracle Dice pool."
+      },
+      {
+        "name": "Stanchion of Holy Martyrs",
+        "text": "While this model is leading a unit, models in that unit have a Save characteristic of 2+ and a 4+ invulnerable save."
+      }
+    ]
+  },
+  "composition": [
+    "1 Imagifier"
+  ],
+  "loadout": "This model is equipped with: bolt pistol; boltgun; close combat weapon.",
+  "wargear_options": [],
+  "wargear_options_text": [
+    "None"
+  ],
+  "attachment": {
+    "role": "support",
+    "can_attach_to": [
+      "Battle Sisters Squad",
+      "Celestian Insidiants",
+      "Celestian Sacresants",
+      "Dominion Squad",
+      "Retributor Squad"
+    ],
+    "datasheet_text": "This model can be attached to the following units:\n- **BATTLE SISTERS SQUAD**\n- **CELESTIAN INSIDIANTS**\n- **CELESTIAN SACRESANTS**\n- **CRUSADERS**\n- **DOMINION SQUAD**\n- **RETRIBUTOR SQUAD**"
+  },
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 1,
+            "pts": 45,
+            "change": "-10"
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 1,
+        "pts": 45
+      }
+    ]
+  },
+  "fluff": "It is the most sacred role of the Imagifier to extol the virtues of fallen Sisters and preach tales of their saintly deeds. Imagifiers bear aloft great stanchions in the image of a martyr inscribed with holy texts and go wherever the fighting is thickest to recite litanies and inspire their fellow Sisters."
+}

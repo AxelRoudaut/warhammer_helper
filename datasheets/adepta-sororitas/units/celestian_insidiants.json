@@ -1,0 +1,268 @@
+{
+  "name": "Celestian Insidiants",
+  "file": "celestian_insidiants.json",
+  "keywords": [
+    "Infantry",
+    "Grenades",
+    "Imperium",
+    "Celestian Insidiants",
+    "Celestian"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "32mm",
+  "profiles": [
+    {
+      "name": "Celestian Insidiant",
+      "M": "6\"",
+      "T": "3",
+      "SV": "3+",
+      "W": "1",
+      "LD": "7+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "5+",
+  "ranged_weapons": [
+    {
+      "name": "Condemnor bolt pistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol",
+            "Devastating Wounds",
+            "Anti-psyker 4+"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inferno pistol",
+      "profiles": [
+        {
+          "range": "6\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "8",
+          "AP": "-4",
+          "D": "D3",
+          "keywords": [
+            "Pistol",
+            "Melta 2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ministorum hand flamer",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Pistol",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Blessed sword",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "3+",
+          "S": "4",
+          "AP": "-2",
+          "D": "2",
+          "keywords": [
+            "Lethal Hits"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Virge of admonition",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "4+",
+          "S": "6",
+          "AP": "-2",
+          "D": "3",
+          "keywords": [
+            "Devastating Wounds",
+            "Anti-psyker 4+"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Null mace",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "3+",
+          "S": "4",
+          "AP": "-1",
+          "D": "1",
+          "keywords": [
+            "Devastating Wounds",
+            "Anti-psyker 4+"
+          ]
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Rituale Nullificatus",
+        "text": "Models in this unit have the Feel No Pain 4+ ability against Psychic Attacks and mortal wounds."
+      },
+      {
+        "name": "Virtue of Intolerance",
+        "text": "At the start of the battle, select one unit from your opponent’s army to be this unit’s quarry. Each time a model in this unit makes an attack that targets its quarry, that attack has the **[PRECISION]** ability and you can re-roll the Hit roll. This ability can be used even if this unit is embarked within a **TRANSPORT**."
+      }
+    ],
+    "wargear": [
+      {
+        "name": "Denuncia oratory",
+        "text": "Each time the bearer’s unit’s quarry is destroyed, you can select a new unit from your opponent’s army to be its quarry."
+      },
+      {
+        "name": "Simulacrum Imperialis",
+        "text": "At the end of your Command phase, for each objective marker you control that has one or more units from your army with this ability within range of it, roll one D6: on a 4+, you gain 1 Miracle dice showing a value equal to that result."
+      }
+    ],
+    "special": [
+      {
+        "name": "Attached Unit",
+        "text": "If a **CHARACTER** unit from your army can be attached to a **DOMINION SQUAD** unit, it can be attached to this unit instead."
+      }
+    ]
+  },
+  "composition": [
+    "1 Celestian Insidiant Superior",
+    "9 Celestian Insidiants"
+  ],
+  "loadout": "Each model is equipped with: condemnor bolt pistol; null mace",
+  "wargear_options": [
+    {
+      "instruction": "The Celestian Insidiant’s Superior’s condemnor bolt pistol can be replaced with 1 inferno pistol.",
+      "options": [
+        {
+          "name": "Inferno pistol",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "Up to 2 Celestian Insidiants can each have their condemnor bolt pistol replaced with 1 Munitorum hand flamer.",
+      "options": [
+        {
+          "name": "Ministorum hand flamer",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "Up to 2 Celestian Insidiants can each have their condemnor bolt pistol and null mace replaced with 1 blessed sword.",
+      "options": [
+        {
+          "name": "Blessed sword",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "One Celestian Insidiant’s condemnor bolt pistol and null mace can be replaced with 1 virge of admonition.",
+      "options": [
+        {
+          "name": "Virge of admonition",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "One Celestian Insidiant’s condemnor bolt pistol can be replaced with 1 Denuncia oratory.",
+      "options": [
+        {
+          "name": "Denuncia oratory",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "One Celestian Insidiant equipped with 1 condemnor bolt pistol can be equipped with 1 Simulacrum Imperialis (that model’s condemnor bolt pistol cannot be replaced).",
+      "options": [
+        {
+          "name": "Simulacrum Imperialis",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "One Celestian Insidiant equipped with 1 condemnor bolt pistol can be equipped with 1 Simulacrum Imperialis (that model’s condemnor bolt pistol cannot be replaced).",
+    "One Celestian Insidiant’s condemnor bolt pistol can be replaced with 1 Denuncia oratory.",
+    "One Celestian Insidiant’s condemnor bolt pistol and null mace can be replaced with 1 virge of admonition.",
+    "Up to 2 Celestian Insidiants can each have their condemnor bolt pistol and null mace replaced with 1 blessed sword.",
+    "Up to 2 Celestian Insidiants can each have their condemnor bolt pistol replaced with 1 Ministorum hand flamer.",
+    "The Celestian Insidiant’s Superior’s condemnor bolt pistol can be replaced with 1 inferno pistol."
+  ],
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "1st to 2nd",
+        "options": [
+          {
+            "models": 10,
+            "pts": 115
+          }
+        ]
+      },
+      {
+        "applies_to": "3rd+",
+        "options": [
+          {
+            "models": 10,
+            "pts": 125
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 10,
+        "pts": 115
+      }
+    ],
+    "community_escalation": {
+      "extra_pts": 10,
+      "after_n_units": 2
+    }
+  },
+  "fluff": "Celestian Insidiants are shadowy figures who specialise in hunting down witches and other heretics for capture or assassination. Employing cunning and skill to creep close to their foes, they explode suddenly into action amidst bellowed prayers and imprecations, hammering their prey with condemnor fire and cutting them down with blade and mace."
+}

@@ -1,0 +1,170 @@
+{
+  "name": "Ministorum Priest",
+  "file": "ministorum_priest.json",
+  "keywords": [
+    "Infantry",
+    "Character",
+    "Imperium",
+    "Penitent",
+    "Ministorum Priest"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "32mm",
+  "profiles": [
+    {
+      "name": "Ministorum Priest",
+      "M": "6\"",
+      "T": "3",
+      "SV": "6+",
+      "W": "3",
+      "LD": "7+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "4+",
+  "ranged_weapons": [
+    {
+      "name": "Holy pistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "3",
+          "BS": "4+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Zealot’s vindictor",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "5",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Power weapon",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "3+",
+          "S": "4",
+          "AP": "-2",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "Zealot’s vindictor",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "4+",
+          "S": "5",
+          "AP": "-1",
+          "D": "2",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Leader"
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Righteous Smiting",
+        "text": "While this model is leading a unit, each time a model in that unit makes a melee attack, add 1 to the Wound roll."
+      },
+      {
+        "name": "Zealot",
+        "text": "Once per battle, in the Fight phase, this model can use this ability. If it does, until the end of the phase, improve the Attacks and Strength characteristics of melee weapons equipped by this model by 3."
+      }
+    ],
+    "special": [
+      {
+        "name": "Holy Mission",
+        "text": "If this model is attached to a **DOMINION SQUAD** during the Declare Battle Formations step, it gains the Scouts 6\" ability. If this model is attached to a **SISTERS NOVITIATE SQUAD** during the Declare Battle Formations step, it gains the Infiltrators ability."
+      }
+    ]
+  },
+  "composition": [
+    "1 Ministorum Priest"
+  ],
+  "loadout": "This model is equipped with: zealot’s vindictor.",
+  "wargear_options": [
+    {
+      "instruction": "This model’s zealot’s vindictor can be replaced with 1 holy pistol and 1 power weapon.",
+      "options": [
+        {
+          "name": "Holy pistol",
+          "pts": 0
+        },
+        {
+          "name": "Power weapon",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "This model’s zealot’s vindictor can be replaced with 1 holy pistol and 1 power weapon."
+  ],
+  "attachment": {
+    "role": "leader",
+    "can_attach_to": [
+      "Arco-flagellants",
+      "Battle Sisters Squad",
+      "Celestian Insidiants",
+      "Dominion Squad",
+      "Sanctifiers",
+      "Sisters Novitiate Squad"
+    ],
+    "datasheet_text": "This model can be attached to the following units:\n- **ARCO-FLAGELLANTS**\n- **BATTLE SISTERS SQUAD**\n- **CELESTIAN INSIDIANTS**\n- **CRUSADERS**\n- **DOMINION SQUAD**\n- **SANCTIFIERS**\n- **SISTERS NOVITIATE SQUAD**"
+  },
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 1,
+            "pts": 50
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 1,
+        "pts": 50
+      }
+    ]
+  },
+  "fluff": "It is the role of Ministorum Priests to harness the faith of Imperial warriors in battle. They will often join Wars of Faith - though it is not unheard of for a Ministorum Priest to lead one. Filled with a fearsome religious fervour, they incite the faithful a s they bellow catechisms of hatred."
+}

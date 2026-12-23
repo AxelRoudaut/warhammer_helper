@@ -1,0 +1,157 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Player Name: axL
+List Name: penitent champion
+Factions Used: Adepta Sororitas
+Army Points: 2090
+Army Enhancements (list on which model): Psalm of Righteous Judgement (on Hospitaller), Refrain of Enduring Faith (on Ministorum Priest), Catechism of Divine Penitence (on Palatine)
+Disposition: Purge the Foe
+Detachment(s): Penitent Host, Sacred Champions
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ATTACHED UNITS:
+Hospitaller + Celestian Sacresants (235 pts)
+  Hospitaller (85 pts)
+    • Bolt pistol
+    • Chirugeon's tools
+    • Enhancement: Psalm of Righteous Judgement
+  Celestian Sacresants (150 pts)
+    • 9x Celestian Sacresant (Hallowed Mace)
+      • 9x Bolt pistol
+      • 9x Hallowed Mace
+    • Sacresant Superior
+      • Hallowed Mace
+      • Inferno pistol
+
+Ministorum Priest + Arco-Flagellants (205 pts)
+  Ministorum Priest (65 pts)
+    • Zealot's vindictor
+    • Enhancement: Refrain of Enduring Faith
+  Arco-Flagellants (140 pts)
+    • 10x Arco-Flagellant
+      • 10x Arco-flails
+
+Morvenn Vahl + Paragon Warsuits (430 pts)
+  Morvenn Vahl (245 pts)
+    • Fidelis
+    • Lance of Illumination
+    • Paragon missile launcher
+    • Warlord
+  Paragon Warsuits (185 pts)
+    • Paragon Superior
+      • Bolt pistol
+      • Heavy Bolter
+      • Paragon Grenade Launchers
+      • Paragon War Mace
+    • 2x Paragon Warsuit
+      • 2x Bolt pistol
+      • 2x Ministorum heavy flamer
+      • 2x Paragon Grenade Launchers
+      • 2x Paragon War Mace
+
+Palatine + Repentia Squad (215 pts)
+  Palatine (65 pts)
+    • Palatine blade
+    • Plasma pistol
+    • Enhancement: Catechism of Divine Penitence
+  Repentia Squad (150 pts)
+    • Repentia Superior
+      • Bolt pistol
+      • Neural Whips
+    • 9x Sister Repentia
+      • 9x Penitent Eviscerator
+
+Saint Celestine + Zephyrim Squad (200 pts)
+  Saint Celestine (125 pts)
+    • 2x Geminae Superia
+      • 2x Bolt Pistol
+      • 2x Power Weapon
+    • Saint Celestine
+      • The Ardent Blade
+  Zephyrim Squad (75 pts)
+    • 4x Zephyrim
+      • 4x Bolt pistol
+      • 4x Power Weapon
+    • Zephyrim Superior
+      • Plasma pistol
+      • Power Weapon
+      • Sacred Banner
+
+
+CHARACTERS:
+Intranzia Fraye (155 pts)
+  • 2x Heavy bolter
+  • Mace of Saint Praxedes
+  • Melta missile array
+  • 2x Ministorum heavy flamer
+  • Throne of Blame
+
+
+BATTLELINE:
+Battle Sisters Squad (100 pts)
+  • 6x Battle Sister
+    • 6x Bolt pistol
+    • 6x Boltgun
+    • 6x Close combat weapon
+  • Battle Sister w/ Simulacrum Imperialis
+    • Bolt pistol
+    • Boltgun
+    • Close combat weapon
+    • Simulacrum Imperialis
+  • Battle Sister w/ Special Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Ministorum flamer
+  • Battle Sister w/ Special or Heavy Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Meltagun
+  • Sister Superior
+    • Bolt pistol
+    • Close combat weapon
+    • Plasma pistol
+    • Power weapon
+
+
+DEDICATED TRANSPORTS:
+Immolator (110 pts)
+  • Armoured tracks
+  • Heavy Bolter
+  • Hunter-Killer Missile
+  • Twin Heavy Bolter
+
+
+OTHER DATASHEETS:
+Castigator (175 pts)
+  • Armoured tracks
+  • Castigator battle cannon
+  • 3x Heavy bolter
+  • Hunter-Killer Missile
+  • Storm bolter
+
+Mortifiers (70 pts)
+  • Mortifier
+    • 2 Heavy Bolters
+      • 2x Heavy Bolter
+    • Anchorite Sarcophagus
+    • Penitent Buzz-Blade and Penitent Flail
+      • Penitent Buzz-Blade
+      • Penitent Flail
+
+Penitent Engines (70 pts)
+  • Penitent Engine
+    • Penitent Buzz-Blade and Penitent Flail
+      • Penitent Buzz-Blade
+      • Penitent Flail
+    • Penitent Flamers
+
+Retributor Squad (125 pts)
+  • 4x Retributor
+    • 4x Bolt pistol
+    • 4x Close combat weapon
+    • 4x Multi-melta
+  • Retributor Superior
+    • Bolt pistol
+    • Close combat weapon
+    • Plasma pistol
+    • Power weapon
+

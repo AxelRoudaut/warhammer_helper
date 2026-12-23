@@ -1,0 +1,218 @@
+{
+  "name": "Castigator",
+  "file": "castigator.json",
+  "keywords": [
+    "Vehicle",
+    "Smoke",
+    "Imperium",
+    "Castigator",
+    "Frame"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "Hull",
+  "profiles": [
+    {
+      "name": "Castigator",
+      "M": "10\"",
+      "T": "10",
+      "SV": "3+",
+      "W": "11",
+      "LD": "7+",
+      "OC": "3"
+    }
+  ],
+  "invulnerable_save": "6+",
+  "ranged_weapons": [
+    {
+      "name": "Storm bolter",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "2",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Rapid Fire 2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Heavy bolter",
+      "profiles": [
+        {
+          "range": "36\"",
+          "A": "3",
+          "BS": "3+",
+          "S": "5",
+          "AP": "-1",
+          "D": "2",
+          "keywords": [
+            "Sustained Hits 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hunter-killer missile",
+      "profiles": [
+        {
+          "range": "48\"",
+          "A": "1",
+          "BS": "2+",
+          "S": "14",
+          "AP": "-3",
+          "D": "D6",
+          "keywords": [
+            "One Shot"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Castigator autocannons",
+      "profiles": [
+        {
+          "range": "48\"",
+          "A": "4",
+          "BS": "3+",
+          "S": "9",
+          "AP": "-1",
+          "D": "3",
+          "keywords": [
+            "Rapid Fire 4",
+            "Twin-linked"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Castigator battle cannon",
+      "profiles": [
+        {
+          "range": "48\"",
+          "A": "D6+3",
+          "BS": "3+",
+          "S": "10",
+          "AP": "-1",
+          "D": "3",
+          "keywords": [
+            "Ignores Cover",
+            "Blast"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Armoured tracks",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "4+",
+          "S": "6",
+          "AP": "0",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Deadly Demise D3"
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Rites of Castigation",
+        "text": "In your Shooting phase, after this model has shot, select one enemy unit hit by one or more of those attacks. Until the end of the turn, each time a friendly **ADEPTA SORORITAS** unit makes a ranged attack that targets that enemy unit, improve the Armour Penetration characteristic of that attack by 1. The same enemy unit can only be affected by this ability once per turn."
+      }
+    ],
+    "damaged": {
+      "range": "1-4 WOUNDS REMAINING",
+      "text": "While this model has 1-4 wounds remaining, each time this model makes an attack, subtract 1 from the Hit roll."
+    }
+  },
+  "composition": [
+    "1 Castigator"
+  ],
+  "loadout": "This model is equipped with: Castigator autocannons; 3 heavy bolters; armoured tracks.",
+  "wargear_options": [
+    {
+      "instruction": "This model’s Castigator autocannons can be replaced with 1 Castigator battle cannon.",
+      "options": [
+        {
+          "name": "Castigator battle cannon",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "This model can be equipped with 1 hunter-killer missile.",
+      "options": [
+        {
+          "name": "Hunter-killer missile",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "This model can be equipped with 1 storm bolter.",
+      "options": [
+        {
+          "name": "Storm bolter",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "This model can be equipped with 1 storm bolter.",
+    "This model can be equipped with 1 hunter-killer missile.",
+    "This model’s Castigator autocannons can be replaced with 1 Castigator battle cannon."
+  ],
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "1st to 2nd",
+        "options": [
+          {
+            "models": 1,
+            "pts": 175,
+            "change": "+10"
+          }
+        ]
+      },
+      {
+        "applies_to": "3rd+",
+        "options": [
+          {
+            "models": 1,
+            "pts": 195,
+            "change": "+10"
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 1,
+        "pts": 175
+      }
+    ],
+    "community_escalation": {
+      "extra_pts": 20,
+      "after_n_units": 2
+    }
+  },
+  "fluff": "Castigators are powerful battle tanks of the Adepta Sororitas. They provide excellent fire support for Battle Sisters thanks to their varied weapon systems, smashing through the foe’s lines and slaughtering great swathes of enemy infantry in seconds."
+}

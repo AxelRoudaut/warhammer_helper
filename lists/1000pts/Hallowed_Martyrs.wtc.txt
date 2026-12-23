@@ -1,0 +1,100 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Player Name: axL
+List Name: Martyrs Vanguard
+Factions Used: Adepta Sororitas
+Army Points: 985
+Army Enhancements (list on which model): Saintly Example (on Canoness)
+Disposition: Priority Assets
+Detachment(s): Hallowed Martyrs
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ATTACHED UNITS:
+Morvenn Vahl + Paragon Warsuits (445 pts)
+  Morvenn Vahl (245 pts)
+    • Fidelis
+    • Lance of Illumination
+    • Paragon missile launcher
+    • Warlord
+  Paragon Warsuits (200 pts)
+    • Paragon Superior
+      • Bolt pistol
+      • Multi-melta
+      • Paragon storm bolters
+      • Paragon war blade
+    • 2x Paragon Warsuit
+      • 2x Bolt pistol
+      • 2x Multi-melta
+      • 2x Paragon storm bolters
+      • 2x Paragon war blade
+
+Canoness + Dominion Squad (190 pts)
+  Canoness (70 pts)
+    • Plasma pistol
+    • Power weapon
+    • Rod of Office
+    • Enhancement: Saintly Example
+  Dominion Squad (120 pts)
+    • 4x Dominion
+      • 4x Bolt pistol
+      • 4x Boltgun
+      • 4x Close combat weapon
+    • Dominion w/ Simulacrum Imperialis
+      • Bolt pistol
+      • Boltgun
+      • Close combat weapon
+      • Simulacrum Imperialis
+    • 4x Dominion w/ Special Weapon
+      • 4x Bolt pistol
+      • 4x Close combat weapon
+      • 4x Meltagun
+    • Dominion Superior
+      • Bolt pistol
+      • Close combat weapon
+      • Plasma pistol
+      • Power weapon
+
+
+BATTLELINE:
+Battle Sisters Squad (100 pts)
+  • 6x Battle Sister
+    • 6x Bolt pistol
+    • 6x Boltgun
+    • 6x Close combat weapon
+  • Battle Sister w/ Simulacrum Imperialis
+    • Bolt pistol
+    • Boltgun
+    • Close combat weapon
+    • Simulacrum Imperialis
+  • Battle Sister w/ Special Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Meltagun
+  • Battle Sister w/ Special or Heavy Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Multi-melta
+  • Sister Superior
+    • Bolt pistol
+    • Close combat weapon
+    • Plasma pistol
+    • Power weapon
+
+
+DEDICATED TRANSPORTS:
+Sororitas Rhino (75 pts)
+  • Armoured tracks
+  • Hunter-killer missile
+  • Storm bolter
+
+
+OTHER DATASHEETS:
+Castigator (175 pts)
+  • Armoured tracks
+  • Castigator battle cannon
+  • 3x Heavy bolter
+  • Hunter-killer missile
+  • Storm bolter
+
+
+NOTES:
+  • Embarked at start: Sororitas Rhino: Canoness + Dominion Squad (11 models)

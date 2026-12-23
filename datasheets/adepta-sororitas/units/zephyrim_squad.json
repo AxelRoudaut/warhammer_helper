@@ -1,0 +1,186 @@
+{
+  "name": "Zephyrim Squad",
+  "file": "zephyrim_squad.json",
+  "keywords": [
+    "Infantry",
+    "Jump Pack",
+    "Fly",
+    "Grenades",
+    "Imperium",
+    "Zephyrim Squad"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "32mm",
+  "profiles": [
+    {
+      "name": "Zephyrim",
+      "M": "12\"",
+      "T": "3",
+      "SV": "3+",
+      "W": "1",
+      "LD": "7+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "5+",
+  "ranged_weapons": [
+    {
+      "name": "Bolt pistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Plasma pistol",
+      "profiles": [
+        {
+          "profile": "Standard",
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "7",
+          "AP": "-2",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "profile": "Supercharge",
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "8",
+          "AP": "-3",
+          "D": "2",
+          "keywords": [
+            "Pistol",
+            "Hazardous"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Power weapon",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "3+",
+          "S": "4",
+          "AP": "-2",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Deep Strike"
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Embodied Prophecy",
+        "text": "Each time this unit is selected to fight, select one of the following abilities to apply to melee weapons equipped by models in this unit until the end of the phase:\n\n■ [SUSTAINED HITS 1]\n■ [LETHAL HITS]\n\nIf this unit made a Charge move this turn, until the end of the phase, select both abilities above to apply to melee weapons equipped by models in this unit instead."
+      }
+    ],
+    "wargear": [
+      {
+        "name": "Sacred Banner",
+        "text": "You can re-roll Advance and Charge rolls made for the bearer’s unit."
+      }
+    ]
+  },
+  "composition": [
+    "1 Zephyrim Superior",
+    "4-9 Zephyrim"
+  ],
+  "loadout": "Every model is equipped with: bolt pistol; power weapon.",
+  "wargear_options": [
+    {
+      "instruction": "The Zephyrim Superior can be equipped with 1 sacred banner.",
+      "options": [
+        {
+          "name": "Sacred Banner",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "The Zephyrim Superior’s bolt pistol can be replaced with 1 plasma pistol.",
+      "options": [
+        {
+          "name": "Plasma pistol",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "The Zephyrim Superior’s bolt pistol can be replaced with 1 plasma pistol.",
+    "The Zephyrim Superior can be equipped with 1 sacred banner."
+  ],
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "1st to 2nd",
+        "options": [
+          {
+            "models": 5,
+            "pts": 75
+          },
+          {
+            "models": 10,
+            "pts": 150
+          }
+        ]
+      },
+      {
+        "applies_to": "3rd+",
+        "options": [
+          {
+            "models": 5,
+            "pts": 85
+          },
+          {
+            "models": 10,
+            "pts": 160
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 5,
+        "pts": 75
+      },
+      {
+        "models": 10,
+        "pts": 150
+      }
+    ],
+    "community_escalation": {
+      "extra_pts": 10,
+      "after_n_units": 2
+    }
+  },
+  "fluff": "Only those who experience a direct and persistent connection with the Emperor become Zephyrim. They are divine destroyers, figures of fathomless passion and integrity. On the battlefield, they strike down their foes with ruthless precision while their angelic singing drowns out the screams of the dying."
+}

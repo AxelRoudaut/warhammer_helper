@@ -1,0 +1,286 @@
+{
+  "name": "Paragon Warsuits",
+  "file": "paragon_warsuits.json",
+  "keywords": [
+    "Vehicle",
+    "Walker",
+    "Grenades",
+    "Imperium",
+    "Paragon Warsuits"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "50mm",
+  "profiles": [
+    {
+      "name": "Paragon",
+      "M": "8\"",
+      "T": "7",
+      "SV": "2+",
+      "W": "4",
+      "LD": "7+",
+      "OC": "2"
+    }
+  ],
+  "invulnerable_save": "4+",
+  "ranged_weapons": [
+    {
+      "name": "Bolt pistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Heavy bolter",
+      "profiles": [
+        {
+          "range": "36\"",
+          "A": "3",
+          "BS": "3+",
+          "S": "5",
+          "AP": "-1",
+          "D": "2",
+          "keywords": [
+            "Sustained Hits 1"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Paragon storm bolters",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "2",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Twin-linked",
+            "Rapid Fire 2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Ministorum heavy flamer",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "6",
+          "AP": "-1",
+          "D": "1",
+          "keywords": [
+            "Torrent",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Paragon grenade launchers",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "9",
+          "AP": "-2",
+          "D": "D3",
+          "keywords": [
+            "Twin-linked"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Multi-melta",
+      "profiles": [
+        {
+          "range": "18\"",
+          "A": "2",
+          "BS": "3+",
+          "S": "9",
+          "AP": "-4",
+          "D": "D6",
+          "keywords": [
+            "Melta 2"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Paragon war blade",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "3+",
+          "S": "8",
+          "AP": "-2",
+          "D": "2",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "Paragon war mace",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "3+",
+          "S": "12",
+          "AP": "-1",
+          "D": "3",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Righteous Paragons",
+        "text": "Each time a model in this unit makes an attack that targets a **MONSTER** or **VEHICLE** unit, add 1 to the Hit roll and add 1 to the Wound roll."
+      }
+    ]
+  },
+  "composition": [
+    "1 Paragon Superior",
+    "2 Paragons"
+  ],
+  "loadout": "Every model is equipped with: bolt pistol; heavy bolter; Paragon storm bolters; Paragon war blade.",
+  "wargear_options": [
+    {
+      "instruction": "Any number of models can each have their Paragon storm bolters replaced with 1 Paragon grenade launchers.",
+      "options": [
+        {
+          "name": "Paragon grenade launchers",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "Any number of models can each have their heavy bolter replaced with one of the following:",
+      "options": [
+        {
+          "name": "Ministorum heavy flamer",
+          "pts": 0
+        },
+        {
+          "name": "Multi-melta",
+          "pts": 5
+        }
+      ]
+    },
+    {
+      "instruction": "Any number of models can each have their Paragon war blade replaced with 1 Paragon war mace.",
+      "options": [
+        {
+          "name": "Paragon war mace",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "Any number of models can each have their Paragon storm bolters replaced with 1 Paragon grenade launchers.",
+      "options": [
+        {
+          "name": "Paragon grenade launchers",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "Any number of models can each have their heavy bolter replaced with one of the following:",
+      "options": [
+        {
+          "name": "Ministorum heavy flamer",
+          "pts": 0
+        },
+        {
+          "name": "Multi-melta",
+          "pts": 5
+        }
+      ]
+    },
+    {
+      "instruction": "Any number of models can each have their Paragon war blade replaced with 1 Paragon war mace.",
+      "options": [
+        {
+          "name": "Paragon war mace",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "Any number of models can each have their Paragon war blade replaced with 1 Paragon war mace.",
+    "Any number of models can each have their heavy bolter replaced with one of the following: ◦ 1 Ministorum heavy flamer ◦ 1 multi-melta",
+    "Any number of models can each have their Paragon storm bolters replaced with 1 Paragon grenade launchers."
+  ],
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "1st to 2nd",
+        "options": [
+          {
+            "models": 3,
+            "pts": 185,
+            "change": "+20"
+          }
+        ]
+      },
+      {
+        "applies_to": "3rd+",
+        "options": [
+          {
+            "models": 3,
+            "pts": 195,
+            "change": "+20"
+          }
+        ]
+      }
+    ],
+    "wargear_costs": [
+      {
+        "item": "Multi-melta",
+        "per": "model",
+        "pts": 5,
+        "change": "-5"
+      }
+    ],
+    "community_base": [
+      {
+        "models": 3,
+        "pts": 185
+      }
+    ],
+    "community_escalation": {
+      "extra_pts": 10,
+      "after_n_units": 2
+    }
+  },
+  "fluff": "A pilot must have immense faith for a Paragon Warsuit’s spirit to trust them. They must also have incredible skill to handle its control system, which allows for highly complex and fluid movements. Mastering a Paragon Warsuit makes a Sister capable of engaging the most fearsome enemies and emerging victorious."
+}

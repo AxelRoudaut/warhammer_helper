@@ -1,0 +1,113 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Player Name: axL
+List Name: Peyssergue 
+Factions Used: Adepta Sororitas
+Army Points: 1565
+Army Enhancements (list on which model): Refrain of Enduring Faith (on Ministorum Priest), Catechism of Divine Penitence (on Palatine)
+Disposition: Purge the Foe
+Detachment(s): Penitent Host, Sacred Champions
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ATTACHED UNITS:
+Hospitaller + Celestian Sacresants (215 pts)
+  Hospitaller (65 pts)
+    • Bolt pistol
+    • Chirugeon's tools
+  Celestian Sacresants (150 pts)
+    • 9x Celestian Sacresant (Anointed Halberd)
+      • 9x Anointed Halberd
+      • 9x Bolt pistol
+    • Sacresant Superior
+      • Hallowed Mace
+      • Inferno pistol
+
+Ministorum Priest + Arco-Flagellants (205 pts)
+  Ministorum Priest (65 pts)
+    • Zealot's vindictor
+    • Enhancement: Refrain of Enduring Faith
+  Arco-Flagellants (140 pts)
+    • 10x Arco-Flagellant
+      • 10x Arco-flails
+
+Morvenn Vahl + Paragon Warsuits (445 pts)
+  Morvenn Vahl (245 pts)
+    • Fidelis
+    • Lance of Illumination
+    • Paragon missile launcher
+    • Warlord
+  Paragon Warsuits (200 pts)
+    • Paragon Superior
+      • Bolt pistol
+      • Multi-melta
+      • Paragon Grenade Launchers
+      • Paragon War Mace
+    • 2x Paragon Warsuit
+      • 2x Bolt pistol
+      • 2x Multi-melta
+      • 2x Paragon Grenade Launchers
+      • 2x Paragon War Mace
+
+Palatine + Repentia Squad (215 pts)
+  Palatine (65 pts)
+    • Palatine blade
+    • Plasma pistol
+    • Enhancement: Catechism of Divine Penitence
+  Repentia Squad (150 pts)
+    • Repentia Superior
+      • Bolt pistol
+      • Neural Whips
+    • 9x Sister Repentia
+      • 9x Penitent Eviscerator
+
+
+BATTLELINE:
+Battle Sisters Squad (100 pts)
+  • 6x Battle Sister
+    • 6x Bolt pistol
+    • 6x Boltgun
+    • 6x Close combat weapon
+  • Battle Sister w/ Simulacrum Imperialis
+    • Bolt pistol
+    • Boltgun
+    • Close combat weapon
+    • Simulacrum Imperialis
+  • Battle Sister w/ Special Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Meltagun
+  • Battle Sister w/ Special or Heavy Weapon
+    • Bolt pistol
+    • Close combat weapon
+    • Multi-melta
+  • Sister Superior
+    • Bolt pistol
+    • Close combat weapon
+    • Plasma pistol
+    • Power weapon
+
+
+OTHER DATASHEETS:
+Castigator (175 pts)
+  • Armoured tracks
+  • Castigator battle cannon
+  • 3x Heavy bolter
+  • Hunter-Killer Missile
+  • Storm bolter
+
+Mortifiers (70 pts)
+  • Mortifier
+    • 2 Heavy Bolters
+      • 2x Heavy Bolter
+    • Anchorite Sarcophagus
+    • Twin Penitent Flails
+
+Penitent Engines (70 pts)
+  • Penitent Engine
+    • Penitent Flamers
+    • Twin Penitent Buzz-Blades
+
+Penitent Engines (70 pts)
+  • Penitent Engine
+    • Penitent Flamers
+    • Twin Penitent Buzz-Blades
+

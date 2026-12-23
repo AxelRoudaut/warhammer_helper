@@ -1,0 +1,95 @@
+{
+  "name": "Arco-flagellants",
+  "file": "arco_flagellants.json",
+  "keywords": [
+    "Infantry",
+    "Imperium",
+    "Penitent",
+    "Arco-flagellants"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "25mm",
+  "profiles": [
+    {
+      "name": "Arco-flagellants",
+      "M": "7\"",
+      "T": "3",
+      "SV": "7+",
+      "W": "2",
+      "LD": "8+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "6+",
+  "ranged_weapons": [],
+  "melee_weapons": [
+    {
+      "name": "Arco-flails",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "4+",
+          "S": "5",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Sustained Hits 1"
+          ]
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Feel No Pain 5+"
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Extremis Trigger Word",
+        "text": "Each time this unit is selected to fight, you can choose to invoke its extremis trigger word. If you do, until the end of the phase, arco-flails equipped by models in this unit have an Attacks characteristic of 6 and the **[HAZARDOUS]** ability."
+      }
+    ]
+  },
+  "composition": [
+    "3-10 Arco-flagellants"
+  ],
+  "loadout": "Every model is equipped with: arco-flails.",
+  "wargear_options": [],
+  "wargear_options_text": [
+    "None"
+  ],
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 3,
+            "pts": 50
+          },
+          {
+            "models": 10,
+            "pts": 140
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 3,
+        "pts": 50
+      },
+      {
+        "models": 10,
+        "pts": 140
+      }
+    ]
+  },
+  "fluff": "Arco-flagellants are fitted with cybernetic weaponry and subdermal stimulant pumps as punishment for past misdeeds. When battle commences, trigger words energise their bodies and the Arco-flagellants launch on the enemy. They lash any foe they reach to pieces with cyber-implanted flails."
+}

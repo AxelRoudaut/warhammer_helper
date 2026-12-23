@@ -1,0 +1,145 @@
+{
+  "name": "Aestred Thurga and Agathae Dolan",
+  "file": "aestred_thurga_and_agathae_dolan.json",
+  "keywords": [
+    "Infantry",
+    "Grenades",
+    "Character",
+    "Epic Hero",
+    "Imperium",
+    "Aestred Thurga",
+    "Agathae Dolan"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "Aestred Thurga: 32mm\nAgathae Dolan: 25mm",
+  "profiles": [
+    {
+      "name": "Aestred Thurga",
+      "M": "6\"",
+      "T": "3",
+      "SV": "2+",
+      "W": "4",
+      "LD": "6+",
+      "OC": "1"
+    },
+    {
+      "name": "Agathae Dolan",
+      "M": "6\"",
+      "T": "3",
+      "SV": "6+",
+      "W": "3",
+      "LD": "7+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "4+",
+  "ranged_weapons": [
+    {
+      "name": "Bolt pistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "3+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Scribe’s staff",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "3",
+          "WS": "4+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "Blade of Vigil",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "2+",
+          "S": "5",
+          "AP": "-2",
+          "D": "2",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Leader"
+    ],
+    "faction": [
+      "Acts of Faith"
+    ],
+    "unit": [
+      {
+        "name": "Auto-Tapestry of the Emperor’s Judgement",
+        "text": "While this unit is leading a unit and contains an Aestred Thurga model, weapons equipped by models in that unit have the **[DEVASTATING WOUNDS]** ability."
+      },
+      {
+        "name": "Recount the Deeds of the Saints",
+        "text": "While this unit is leading a unit and contains an Agathe Dolan model, each time that unit destroys an enemy unit, you gain 1 Miracle dice. When that Agathae Dolan model is destroyed, you gain D3 Miracle dice."
+      }
+    ]
+  },
+  "composition": [
+    "1 Aestred Thurga – EPIC HERO",
+    "1 Agathae Dolan – EPIC HERO"
+  ],
+  "loadout": "Aestred Thurga is equipped with: bolt pistol; Blade of Vigil.\nAgathae Dolan is equipped with: bolt pistol; scribe’s staff.",
+  "wargear_options": [],
+  "wargear_options_text": [
+    "None"
+  ],
+  "attachment": {
+    "role": "leader",
+    "can_attach_to": [
+      "Battle Sisters Squad",
+      "Celestian Insidiants",
+      "Celestian Sacresants",
+      "Dominion Squad",
+      "Retributor Squad",
+      "Sisters Novitiate Squad"
+    ],
+    "datasheet_text": "This model can be attached to the following units:\n- **BATTLE SISTERS SQUAD**\n- **CELESTIAN INSIDIANTS**\n- **CELESTIAN SACRESANTS**\n- **CRUSADERS**\n- **DOMINION SQUAD**\n- **RETRIBUTOR SQUAD**\n- **SISTERS NOVITIATE SQUAD**"
+  },
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 2,
+            "pts": 80
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 2,
+        "pts": 80
+      }
+    ]
+  },
+  "fluff": "Aestred Thurga is a powerful warrior in her own right, but recognises with great humility that the ancient relic standard she carries is far more important than she can ever be. She will gladly die to protect the Auto-Tapestry of the Emperor’s Judgement, while the Sisters she fights alongside are inspired to carry out great deeds of faith in its presence – feats recorded by the Hagiolater, Agathae Dolan."
+}

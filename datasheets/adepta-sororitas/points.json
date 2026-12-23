@@ -1,0 +1,943 @@
+{
+  "source": "https://40k-rules.warhammer-community.com/en/adepta-sororitas",
+  "version": "v1.7",
+  "fetched": "2026-12-23",
+  "detachments": [
+    {
+      "name": "Army of Faith",
+      "detachment_points": 2,
+      "tags": [
+        "TAKE AND HOLD"
+      ],
+      "enhancements": [
+        {
+          "name": "Blade of Saint Ellynor",
+          "pts": 15
+        },
+        {
+          "name": "Divine Aspect",
+          "pts": 5
+        },
+        {
+          "name": "Litanies of Faith",
+          "pts": 10
+        },
+        {
+          "name": "Triptych of the Macharian Crusade",
+          "pts": 20
+        }
+      ]
+    },
+    {
+      "name": "Bringers of Flame",
+      "detachment_points": 2,
+      "tags": [
+        "PRIORITY ASSETS"
+      ],
+      "enhancements": [
+        {
+          "name": "Fire and Fury",
+          "pts": 30
+        },
+        {
+          "name": "Iron Surplice of Saint Istalela",
+          "pts": 10
+        },
+        {
+          "name": "Manual of Saint Griselda",
+          "pts": 20
+        },
+        {
+          "name": "Righteous Rage",
+          "pts": 15
+        }
+      ]
+    },
+    {
+      "name": "Champions of Faith",
+      "detachment_points": 2,
+      "tags": [
+        "DISRUPTION",
+        "UNIQUE: REVEREND"
+      ],
+      "enhancements": [
+        {
+          "name": "Eyes of the Oracle",
+          "pts": 10
+        },
+        {
+          "name": "Mark of Devotion",
+          "pts": 30
+        },
+        {
+          "name": "Sanctified Amulet",
+          "pts": 25
+        },
+        {
+          "name": "Triptych of Judgement",
+          "pts": 15
+        }
+      ]
+    },
+    {
+      "name": "Chorus of Condemnation",
+      "detachment_points": 1,
+      "tags": [
+        "RECONNAISSANCE"
+      ],
+      "enhancements": [
+        {
+          "name": "Clarion of Urgency",
+          "pts": 15
+        },
+        {
+          "name": "Symphonic Payload (Upgrade)",
+          "pts": 15,
+          "change": "+5"
+        }
+      ]
+    },
+    {
+      "name": "Hallowed Martyrs",
+      "detachment_points": 3,
+      "tags": [
+        "TAKE AND HOLD",
+        "PRIORITY ASSETS"
+      ],
+      "enhancements": [
+        {
+          "name": "Chaplet of Sacrifice",
+          "pts": 25
+        },
+        {
+          "name": "Mantle of Ophelia",
+          "pts": 20
+        },
+        {
+          "name": "Saintly Example",
+          "pts": 10
+        },
+        {
+          "name": "Through Suffering, Strength",
+          "pts": 25
+        }
+      ]
+    },
+    {
+      "name": "Penitent Host",
+      "detachment_points": 2,
+      "tags": [
+        "PURGE THE FOE"
+      ],
+      "enhancements": [
+        {
+          "name": "Catechism of Divine Penitence",
+          "pts": 15,
+          "leader": "REPENTIA SQUAD"
+        },
+        {
+          "name": "Psalm of Righteous Judgement",
+          "pts": 20
+        },
+        {
+          "name": "Refrain of Enduring Faith",
+          "pts": 15
+        },
+        {
+          "name": "Verse of Holy Piety",
+          "pts": 15
+        }
+      ]
+    },
+    {
+      "name": "Sacred Champions",
+      "detachment_points": 1,
+      "tags": [
+        "TAKE AND HOLD",
+        "UNIQUE: REVEREND"
+      ],
+      "enhancements": [
+        {
+          "name": "Perfervid Haste",
+          "pts": 10
+        },
+        {
+          "name": "Writ of Compunction (Upgrade)",
+          "pts": 20
+        }
+      ]
+    },
+    {
+      "name": "Sanctified Orators",
+      "detachment_points": 1,
+      "tags": [
+        "DISRUPTION"
+      ],
+      "enhancements": [
+        {
+          "name": "Hagiomnifex (Upgrade)",
+          "pts": 25
+        }
+      ]
+    }
+  ],
+  "units": [
+    {
+      "name": "Aestred Thurga and Agathae Dolan",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 2,
+              "pts": 80
+            }
+          ]
+        }
+      ],
+      "leader": [
+        "Battle Sisters Squad",
+        "Celestian Insidiants",
+        "Celestian Sacresants",
+        "Dominion Squad",
+        "Retributor Squad",
+        "Sisters Novitiate Squad"
+      ]
+    },
+    {
+      "name": "Arco-flagellants",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 3,
+              "pts": 50
+            },
+            {
+              "models": 10,
+              "pts": 140
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Battle Sisters Squad",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 10,
+              "pts": 100
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Canoness",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 1,
+              "pts": 60
+            }
+          ]
+        }
+      ],
+      "leader": [
+        "Battle Sisters Squad",
+        "Celestian Insidiants",
+        "Celestian Sacresants",
+        "Dominion Squad",
+        "Retributor Squad",
+        "Sisters Novitiate Squad"
+      ]
+    },
+    {
+      "name": "Canoness with Jump Pack",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 1,
+              "pts": 75
+            }
+          ]
+        }
+      ],
+      "leader": [
+        "Seraphim Squad",
+        "Zephyrim Squad"
+      ]
+    },
+    {
+      "name": "Castigator",
+      "tiers": [
+        {
+          "applies_to": "1st to 2nd",
+          "options": [
+            {
+              "models": 1,
+              "pts": 175,
+              "change": "+10"
+            }
+          ]
+        },
+        {
+          "applies_to": "3rd+",
+          "options": [
+            {
+              "models": 1,
+              "pts": 195,
+              "change": "+10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Celestian Insidiants",
+      "tiers": [
+        {
+          "applies_to": "1st to 2nd",
+          "options": [
+            {
+              "models": 10,
+              "pts": 115
+            }
+          ]
+        },
+        {
+          "applies_to": "3rd+",
+          "options": [
+            {
+              "models": 10,
+              "pts": 125
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Celestian Sacresants",
+      "tiers": [
+        {
+          "applies_to": "1st to 2nd",
+          "options": [
+            {
+              "models": 5,
+              "pts": 75
+            },
+            {
+              "models": 10,
+              "pts": 150
+            }
+          ]
+        },
+        {
+          "applies_to": "3rd+",
+          "options": [
+            {
+              "models": 5,
+              "pts": 85
+            },
+            {
+              "models": 10,
+              "pts": 160
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Daemonifuge",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 2,
+              "pts": 85
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Dialogus",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 1,
+              "pts": 30,
+              "change": "-10"
+            }
+          ]
+        }
+      ],
+      "support": [
+        "Battle Sisters Squad",
+        "Celestian Insidiants",
+        "Celestian Sacresants",
+        "Dominion Squad",
+        "Retributor Squad",
+        "Sisters Novitiate Squad"
+      ]
+    },
+    {
+      "name": "Dogmata",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 1,
+              "pts": 35,
+              "change": "-10"
+            }
+          ]
+        }
+      ],
+      "support": [
+        "Battle Sisters Squad",
+        "Celestian Insidiants",
+        "Celestian Sacresants",
+        "Dominion Squad",
+        "Retributor Squad"
+      ]
+    },
+    {
+      "name": "Dominion Squad",
+      "tiers": [
+        {
+          "applies_to": "1st to 2nd",
+          "options": [
+            {
+              "models": 10,
+              "pts": 100,
+              "change": "+10"
+            }
+          ]
+        },
+        {
+          "applies_to": "3rd+",
+          "options": [
+            {
+              "models": 10,
+              "pts": 110,
+              "change": "+10"
+            }
+          ]
+        }
+      ],
+      "wargear_costs": [
+        {
+          "item": "Meltagun",
+          "per": "model",
+          "pts": 5
+        }
+      ]
+    },
+    {
+      "name": "Exorcist",
+      "tiers": [
+        {
+          "applies_to": "1st to 2nd",
+          "options": [
+            {
+              "models": 1,
+              "pts": 180,
+              "change": "+5"
+            }
+          ]
+        },
+        {
+          "applies_to": "3rd+",
+          "options": [
+            {
+              "models": 1,
+              "pts": 220,
+              "change": "+5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Hospitaller",
+      "tiers": [
+        {
+          "applies_to": "1st",
+          "options": [
+            {
+              "models": 1,
+              "pts": 65
+            }
+          ]
+        },
+        {
+          "applies_to": "2nd+",
+          "options": [
+            {
+              "models": 1,
+              "pts": 75
+            }
+          ]
+        }
+      ],
+      "support": [
+        "Battle Sisters Squad",
+        "Celestian Insidiants",
+        "Celestian Sacresants",
+        "Dominion Squad",
+        "Retributor Squad",
+        "Sisters Novitiate Squad"
+      ]
+    },
+    {
+      "name": "Imagifier",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 1,
+              "pts": 45,
+              "change": "-10"
+            }
+          ]
+        }
+      ],
+      "support": [
+        "Battle Sisters Squad",
+        "Celestian Insidiants",
+        "Celestian Sacresants",
+        "Dominion Squad",
+        "Retributor Squad"
+      ]
+    },
+    {
+      "name": "Immolator",
+      "tiers": [
+        {
+          "applies_to": "1st to 3rd",
+          "options": [
+            {
+              "models": 1,
+              "pts": 110,
+              "change": "+10"
+            }
+          ]
+        },
+        {
+          "applies_to": "4th+",
+          "options": [
+            {
+              "models": 1,
+              "pts": 125,
+              "change": "+10"
+            }
+          ]
+        }
+      ],
+      "wargear_costs": [
+        {
+          "item": "Twin Multi-melta",
+          "per": "model",
+          "pts": 15
+        }
+      ]
+    },
+    {
+      "name": "Intranzia Fraye",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 1,
+              "pts": 155,
+              "change": "+20"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Junith Eruita",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 1,
+              "pts": 105
+            }
+          ]
+        }
+      ],
+      "leader": [
+        "Battle Sisters Squad",
+        "Celestian Insidiants",
+        "Celestian Sacresants",
+        "Dominion Squad",
+        "Retributor Squad",
+        "Sisters Novitiate Squad"
+      ]
+    },
+    {
+      "name": "Ministorum Priest",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 1,
+              "pts": 50
+            }
+          ]
+        }
+      ],
+      "leader": [
+        "Arco-flagellants",
+        "Battle Sisters Squad",
+        "Celestian Insidiants",
+        "Dominion Squad",
+        "Sanctifiers",
+        "Sisters Novitiate Squad"
+      ]
+    },
+    {
+      "name": "Mortifiers",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 1,
+              "pts": 70
+            },
+            {
+              "models": 2,
+              "pts": 140,
+              "change": "+10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Morvenn Vahl",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 1,
+              "pts": 245,
+              "change": "+30"
+            }
+          ]
+        }
+      ],
+      "leader": [
+        "Paragon Warsuits"
+      ]
+    },
+    {
+      "name": "Palatine",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 1,
+              "pts": 50
+            }
+          ]
+        }
+      ],
+      "leader": [
+        "Battle Sisters Squad",
+        "Celestian Insidiants",
+        "Celestian Sacresants",
+        "Dominion Squad",
+        "Retributor Squad",
+        "Sisters Novitiate Squad"
+      ]
+    },
+    {
+      "name": "Paragon Warsuits",
+      "tiers": [
+        {
+          "applies_to": "1st to 2nd",
+          "options": [
+            {
+              "models": 3,
+              "pts": 185,
+              "change": "+20"
+            }
+          ]
+        },
+        {
+          "applies_to": "3rd+",
+          "options": [
+            {
+              "models": 3,
+              "pts": 195,
+              "change": "+20"
+            }
+          ]
+        }
+      ],
+      "wargear_costs": [
+        {
+          "item": "Multi-melta",
+          "per": "model",
+          "pts": 5,
+          "change": "-5"
+        }
+      ]
+    },
+    {
+      "name": "Penitent Engines",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 1,
+              "pts": 70
+            },
+            {
+              "models": 2,
+              "pts": 140
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Repentia Squad",
+      "tiers": [
+        {
+          "applies_to": "1st to 2nd",
+          "options": [
+            {
+              "models": 5,
+              "pts": 70
+            },
+            {
+              "models": 10,
+              "pts": 150,
+              "change": "+10"
+            }
+          ]
+        },
+        {
+          "applies_to": "3rd+",
+          "options": [
+            {
+              "models": 5,
+              "pts": 80
+            },
+            {
+              "models": 10,
+              "pts": 160
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Retributor Squad",
+      "tiers": [
+        {
+          "applies_to": "1st to 2nd",
+          "options": [
+            {
+              "models": 5,
+              "pts": 105
+            }
+          ]
+        },
+        {
+          "applies_to": "3rd+",
+          "options": [
+            {
+              "models": 5,
+              "pts": 115
+            }
+          ]
+        }
+      ],
+      "wargear_costs": [
+        {
+          "item": "Multi-melta",
+          "per": "model",
+          "pts": 5
+        }
+      ]
+    },
+    {
+      "name": "Saint Celestine",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 3,
+              "pts": 125,
+              "change": "-10"
+            }
+          ]
+        }
+      ],
+      "leader": [
+        "Seraphim Squad",
+        "Zephyrim Squad"
+      ]
+    },
+    {
+      "name": "Sanctifiers",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 9,
+              "pts": 110
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Seraphim Squad",
+      "tiers": [
+        {
+          "applies_to": "1st to 2nd",
+          "options": [
+            {
+              "models": 5,
+              "pts": 75
+            },
+            {
+              "models": 10,
+              "pts": 150
+            }
+          ]
+        },
+        {
+          "applies_to": "3rd+",
+          "options": [
+            {
+              "models": 5,
+              "pts": 85
+            },
+            {
+              "models": 10,
+              "pts": 160
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sisters Novitiate Squad",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 10,
+              "pts": 90
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sororitas Rhino",
+      "tiers": [
+        {
+          "applies_to": "1st to 3rd",
+          "options": [
+            {
+              "models": 1,
+              "pts": 75,
+              "change": "+10"
+            }
+          ]
+        },
+        {
+          "applies_to": "4th+",
+          "options": [
+            {
+              "models": 1,
+              "pts": 85,
+              "change": "+10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Triumph of Saint Katherine",
+      "tiers": [
+        {
+          "applies_to": "any",
+          "options": [
+            {
+              "models": 1,
+              "pts": 260,
+              "change": "+15"
+            }
+          ]
+        }
+      ],
+      "leader": [
+        "Battle Sisters Squad"
+      ]
+    },
+    {
+      "name": "Zephyrim Squad",
+      "tiers": [
+        {
+          "applies_to": "1st to 2nd",
+          "options": [
+            {
+              "models": 5,
+              "pts": 75
+            },
+            {
+              "models": 10,
+              "pts": 150
+            }
+          ]
+        },
+        {
+          "applies_to": "3rd+",
+          "options": [
+            {
+              "models": 5,
+              "pts": 85
+            },
+            {
+              "models": 10,
+              "pts": 160
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

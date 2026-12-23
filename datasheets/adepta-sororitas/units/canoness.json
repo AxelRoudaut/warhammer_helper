@@ -1,0 +1,300 @@
+{
+  "name": "Canoness",
+  "file": "canoness.json",
+  "keywords": [
+    "Infantry",
+    "Character",
+    "Grenades",
+    "Imperium",
+    "Canoness"
+  ],
+  "faction_keywords": [
+    "Adepta Sororitas"
+  ],
+  "base_size": "32mm",
+  "profiles": [
+    {
+      "name": "Canoness",
+      "M": "6\"",
+      "T": "3",
+      "SV": "3+",
+      "W": "4",
+      "LD": "7+",
+      "OC": "1"
+    }
+  ],
+  "invulnerable_save": "4+",
+  "ranged_weapons": [
+    {
+      "name": "Bolt Pistol",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "1",
+          "BS": "2+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Plasma pistol",
+      "profiles": [
+        {
+          "profile": "Standard",
+          "range": "12\"",
+          "A": "1",
+          "BS": "2+",
+          "S": "7",
+          "AP": "-2",
+          "D": "1",
+          "keywords": [
+            "Pistol"
+          ]
+        },
+        {
+          "profile": "Supercharge",
+          "range": "12\"",
+          "A": "1",
+          "BS": "2+",
+          "S": "8",
+          "AP": "-3",
+          "D": "2",
+          "keywords": [
+            "Pistol",
+            "Hazardous"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Inferno pistol",
+      "profiles": [
+        {
+          "range": "6\"",
+          "A": "1",
+          "BS": "2+",
+          "S": "8",
+          "AP": "-4",
+          "D": "D3",
+          "keywords": [
+            "Pistol",
+            "Melta 2"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Brazier of holy fire",
+      "profiles": [
+        {
+          "range": "12\"",
+          "A": "D6",
+          "BS": "-",
+          "S": "6",
+          "AP": "-1",
+          "D": "2",
+          "keywords": [
+            "Torrent",
+            "One Shot",
+            "Ignores Cover"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Condemnor boltgun",
+      "profiles": [
+        {
+          "range": "24\"",
+          "A": "1",
+          "BS": "2+",
+          "S": "4",
+          "AP": "0",
+          "D": "1",
+          "keywords": [
+            "Rapid Fire 1",
+            "Precision",
+            "Devastating Wounds",
+            "Anti-psyker 2+"
+          ]
+        }
+      ]
+    }
+  ],
+  "melee_weapons": [
+    {
+      "name": "Hallowed chainsword",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "5",
+          "WS": "2+",
+          "S": "3",
+          "AP": "-1",
+          "D": "1",
+          "keywords": []
+        }
+      ]
+    },
+    {
+      "name": "Blessed blade",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "2+",
+          "S": "6",
+          "AP": "-2",
+          "D": "2",
+          "keywords": [
+            "Lethal Hits"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Power weapon",
+      "profiles": [
+        {
+          "range": "Melee",
+          "A": "4",
+          "WS": "2+",
+          "S": "4",
+          "AP": "-2",
+          "D": "2",
+          "keywords": []
+        }
+      ]
+    }
+  ],
+  "abilities": {
+    "core": [
+      "Leader"
+    ],
+    "faction": [
+      "Acts of Faith",
+      "Strategic Commander"
+    ],
+    "unit": [
+      {
+        "name": "Tactical Leader (Once per battle round, per army)",
+        "text": "When you target this unit with a **core stratagem**, that use is -1 CP."
+      },
+      {
+        "name": "The Emperor’s Grace",
+        "text": "Once per battle, at the start of any phase, this model can use this ability. If it does, until the end of the phase, this model has a 2+ invulnerable save."
+      }
+    ],
+    "wargear": [
+      {
+        "name": "Null Rod",
+        "text": "Models in the bearer’s unit have the Feel No Pain 4+ ability against mortal wounds and Psychic Attacks."
+      },
+      {
+        "name": "Rod of Office",
+        "text": "Each time a model in the bearer’s unit makes an attack, re-roll a Hit roll of 1."
+      }
+    ]
+  },
+  "composition": [
+    "1 Canoness"
+  ],
+  "loadout": "This model is equipped with: bolt pistol; hallowed chainsword.",
+  "wargear_options": [
+    {
+      "instruction": "This model’s bolt pistol can be replaced with one of the following:",
+      "options": [
+        {
+          "name": "Condemnor boltgun",
+          "pts": 0
+        },
+        {
+          "name": "Inferno pistol",
+          "pts": 0
+        },
+        {
+          "name": "Plasma pistol",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "This model’s hallowed chainsword can be replaced with one of the following:",
+      "options": [
+        {
+          "name": "Blessed blade",
+          "pts": 0
+        },
+        {
+          "name": "Power weapon",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "If this model is equipped with a hallowed chainsword, it can be equipped with one of the following:",
+      "options": [
+        {
+          "name": "Brazier of holy fire",
+          "pts": 0
+        },
+        {
+          "name": "Null Rod",
+          "pts": 0
+        }
+      ]
+    },
+    {
+      "instruction": "If this model is equipped with a plasma pistol and a power weapon, it can be equipped with:",
+      "options": [
+        {
+          "name": "Rod of Office",
+          "pts": 0
+        }
+      ]
+    }
+  ],
+  "wargear_options_text": [
+    "If this model is equipped with a plasma pistol and a power weapon, it can be equipped with: ◦ 1 rod of office",
+    "If this model is equipped with a hallowed chainsword, it can be equipped with one of the following: ◦ 1 brazier of holy fire ◦ 1 null rod",
+    "This model’s hallowed chainsword can be replaced with one of the following: ◦ 1 blessed blade ◦ 1 power weapon",
+    "This model’s bolt pistol can be replaced with one of the following: ◦ 1 condemnor boltgun ◦ 1 inferno pistol ◦ 1 plasma pistol"
+  ],
+  "attachment": {
+    "role": "leader",
+    "can_attach_to": [
+      "Battle Sisters Squad",
+      "Celestian Insidiants",
+      "Celestian Sacresants",
+      "Dominion Squad",
+      "Retributor Squad",
+      "Sisters Novitiate Squad"
+    ],
+    "datasheet_text": "This model can be attached to the following units:\n- **BATTLE SISTERS SQUAD**\n- **CELESTIAN INSIDIANTS**\n- **CELESTIAN SACRESANTS**\n- **CRUSADERS**\n- **DOMINION SQUAD**\n- **RETRIBUTOR SQUAD**\n- **SISTERS NOVITIATE SQUAD**"
+  },
+  "points": {
+    "official_tiers": [
+      {
+        "applies_to": "any",
+        "options": [
+          {
+            "models": 1,
+            "pts": 60
+          }
+        ]
+      }
+    ],
+    "community_base": [
+      {
+        "models": 1,
+        "pts": 60
+      }
+    ]
+  },
+  "fluff": "Martial and spiritual commanders of the Orders Militant, Canonesses are as much veteran warriors with decades of experience as they are shining examples of purity. Possessing impeccable leadership skills, tactical prowess and immense faith, Canonesses are beacons of both pious virtue and holy wrath."
+}

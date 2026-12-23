@@ -1,0 +1,169 @@
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Player Name: axL
+List Name: Chorus of Fire
+Factions Used: Adepta Sororitas
+Army Points: 1970
+Army Enhancements (list on which model): Fire and Fury (on Palatine), Iron Surplice of Saint Istalela (on Canoness with Jump Pack), Symphonic Payload (Upgrade) (on Exorcist)
+Disposition: Priority Assets
+Detachment(s): Chorus of Condemnation, Bringers of Flame
++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+
+ATTACHED UNITS:
+Morvenn Vahl + Paragon Warsuits (445 pts)
+  Morvenn Vahl (245 pts)
+    • Fidelis
+    • Lance of Illumination
+    • Paragon missile launcher
+    • Warlord
+  Paragon Warsuits (200 pts)
+    • Paragon Superior
+      • Bolt pistol
+      • Multi-melta
+      • Paragon storm bolters
+      • Paragon war blade
+    • 2x Paragon Warsuit
+      • 2x Bolt pistol
+      • 2x Multi-melta
+      • 2x Paragon storm bolters
+      • 2x Paragon war blade
+
+Palatine + Retributor Squad (205 pts)
+  Palatine (80 pts)
+    • Palatine blade
+    • Plasma pistol
+    • Enhancement: Fire and Fury
+  Retributor Squad (125 pts)
+    • 4x Retributor
+      • 4x Bolt pistol
+      • 4x Close combat weapon
+      • 4x Multi-melta
+    • Retributor Superior
+      • Bolt pistol
+      • Close combat weapon
+      • Plasma pistol
+      • Power weapon
+
+Canoness with Jump Pack + Seraphim Squad (160 pts)
+  Canoness with Jump Pack (85 pts)
+    • Blessed halberd
+    • Enhancement: Iron Surplice of Saint Istalela
+  Seraphim Squad (75 pts)
+    • 2x Seraphim
+      • 4x Bolt pistol
+      • 2x Close combat weapon
+    • 2x Seraphim with Special Weapons
+      • 4x Ministorum hand flamer
+      • 2x Close combat weapon
+    • Seraphim Superior
+      • Plasma pistol
+      • Power weapon
+
+Dialogus + Battle Sisters Squad (130 pts)
+  Dialogus (30 pts)
+    • Bolt pistol
+    • Dialogus staff
+  Battle Sisters Squad (100 pts)
+    • 6x Battle Sister
+      • 6x Bolt pistol
+      • 6x Boltgun
+      • 6x Close combat weapon
+    • Battle Sister w/ Simulacrum Imperialis
+      • Bolt pistol
+      • Boltgun
+      • Close combat weapon
+      • Simulacrum Imperialis
+    • Battle Sister w/ Special Weapon
+      • Bolt pistol
+      • Close combat weapon
+      • Ministorum flamer
+    • Battle Sister w/ Special or Heavy Weapon
+      • Bolt pistol
+      • Close combat weapon
+      • Ministorum heavy flamer
+    • Sister Superior
+      • Bolt pistol
+      • Close combat weapon
+      • Plasma pistol
+      • Power weapon
+
+
+CHARACTERS:
+Intranzia Fraye (155 pts)
+  • 2x Heavy bolter
+  • Mace of Saint Praxedes
+  • Melta missile array
+  • 2x Ministorum heavy flamer
+  • Throne of Blame
+
+
+DEDICATED TRANSPORTS:
+Immolator (110 pts)
+  • Armoured tracks
+  • Heavy bolter
+  • Hunter-killer missile
+  • Immolation flamers
+
+
+OTHER DATASHEETS:
+Paragon Warsuits (200 pts)
+  • Paragon Superior
+    • Bolt pistol
+    • Multi-melta
+    • Paragon storm bolters
+    • Paragon war blade
+  • 2x Paragon Warsuit
+    • 2x Bolt pistol
+    • 2x Multi-melta
+    • 2x Paragon storm bolters
+    • 2x Paragon war blade
+
+Dominion Squad (120 pts)
+  • 4x Dominion
+    • 4x Bolt pistol
+    • 4x Boltgun
+    • 4x Close combat weapon
+  • Dominion w/ Simulacrum Imperialis
+    • Bolt pistol
+    • Boltgun
+    • Close combat weapon
+    • Simulacrum Imperialis
+  • 4x Dominion w/ Special Weapon
+    • 4x Bolt pistol
+    • 4x Close combat weapon
+    • 4x Meltagun
+  • Dominion Superior
+    • Bolt pistol
+    • Close combat weapon
+    • Plasma pistol
+    • Power weapon
+
+Seraphim Squad (75 pts)
+  • 2x Seraphim
+    • 4x Bolt pistol
+    • 2x Close combat weapon
+  • 2x Seraphim with Special Weapons
+    • 4x Ministorum hand flamer
+    • 2x Close combat weapon
+  • Seraphim Superior
+    • Plasma pistol
+    • Power weapon
+
+Exorcist (195 pts)
+  • Armoured tracks
+  • Exorcist missile launcher
+  • Heavy bolter
+  • Hunter-killer missile
+  • Enhancement: Symphonic Payload (Upgrade)
+
+Castigator (175 pts)
+  • Armoured tracks
+  • Castigator battle cannon
+  • 3x Heavy bolter
+  • Hunter-killer missile
+  • Storm bolter
+
+
+NOTES:
+  • Embarked at start: Immolator: Palatine + Retributor Squad (6 models)
+  • Proxy: Canoness with Jump Pack (proxied by proxy model)
+  • Proxy: Exorcist (proxied by Sororitas Rhino)
